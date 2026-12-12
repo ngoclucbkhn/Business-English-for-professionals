@@ -1,0 +1,102 @@
+#Could you ___?|Bạn ... được không?|Nhờ ai đó làm việc gì một cách lịch sự.
+Could you send me the drawing?|Bạn gửi tôi bản vẽ được không?
+Could you check this dimension?|Bạn kiểm tra kích thước này được không?
+Could you explain that again?|Bạn giải thích lại được không?
+Could you call me back later?|Bạn gọi lại cho tôi sau được không?
+Could you join the meeting this afternoon?|Chiều nay bạn tham gia họp được không?
+#Could you walk me through ___?|Bạn giải thích từng bước ... cho tôi được không?|Nhờ người khác giải thích chi tiết, từng bước.
+Could you walk me through the assembly process?|Bạn giải thích từng bước quy trình lắp ráp cho tôi được không?
+Could you walk me through the test results?|Bạn giải thích kết quả thử nghiệm cho tôi được không?
+Could you walk me through the new design?|Bạn giải thích thiết kế mới cho tôi được không?
+Could you walk me through your calculation?|Bạn giải thích phép tính của bạn cho tôi được không?
+#I'm calling about ___.|Tôi gọi về việc ...|Câu mở đầu cuộc gọi, nói ngay lý do.
+I'm calling about the delivery date.|Tôi gọi về ngày giao hàng.
+I'm calling about the quotation you sent.|Tôi gọi về báo giá bạn đã gửi.
+I'm calling about the T1 samples.|Tôi gọi về mẫu T1.
+I'm calling about tomorrow's meeting.|Tôi gọi về cuộc họp ngày mai.
+#I'm working on ___.|Tôi đang làm ...|Báo cáo việc đang làm trong buổi họp ngắn.
+I'm working on the drawings.|Tôi đang làm bản vẽ.
+I'm working on the test report.|Tôi đang làm báo cáo thử nghiệm.
+I'm working on a new bracket.|Tôi đang làm một giá đỡ mới.
+I'm working on the cost reduction.|Tôi đang làm phần giảm chi phí.
+#We need to ___.|Chúng ta cần ...|Nêu việc cần làm.
+We need to replace the cover.|Chúng ta cần thay nắp.
+We need to reduce the cost.|Chúng ta cần giảm chi phí.
+We need to finish by Friday.|Chúng ta cần xong trước thứ Sáu.
+We need to talk to the customer.|Chúng ta cần nói chuyện với khách hàng.
+We need to update the drawing.|Chúng ta cần cập nhật bản vẽ.
+#Let's ___.|Hãy ... / Chúng ta ... nhé.|Đề nghị cả nhóm cùng làm.
+Let's start with the first item.|Hãy bắt đầu với nội dung đầu tiên.
+Let's take a short break.|Chúng ta nghỉ một chút nhé.
+Let's move on to the next point.|Chúng ta chuyển sang ý tiếp theo.
+Let's check the data first.|Hãy kiểm tra dữ liệu trước.
+#What if we ___?|Nếu chúng ta ... thì sao?|Đưa ra phương án một cách nhẹ nhàng.
+What if we change the material?|Nếu chúng ta đổi vật liệu thì sao?
+What if we add a rib here?|Nếu chúng ta thêm gân ở đây thì sao?
+What if we use a different supplier?|Nếu chúng ta dùng nhà cung cấp khác thì sao?
+What if we move the vents to the side?|Nếu chúng ta dời lỗ thông gió sang bên thì sao?
+#How about ___?|Hay là ...?|Gợi ý một lựa chọn. Sau How about là động từ thêm -ing hoặc danh từ.
+How about meeting on Thursday?|Hay là họp vào thứ Năm?
+How about using a standard screw?|Hay là dùng vít tiêu chuẩn?
+How about testing it again tomorrow?|Hay là mai thử lại?
+How about asking the supplier?|Hay là hỏi nhà cung cấp?
+#I'm not sure ___.|Tôi không chắc ...|Bày tỏ nghi ngờ mà không phản đối thẳng.
+I'm not sure it will work.|Tôi không chắc cách đó hiệu quả.
+I'm not sure we can finish on time.|Tôi không chắc chúng ta xong kịp.
+I'm not sure that's correct.|Tôi không chắc điều đó đúng.
+I'm not sure what the customer wants.|Tôi không chắc khách hàng muốn gì.
+#Do you mean ___?|Ý bạn là ...?|Hỏi lại để chắc chắn hiểu đúng.
+Do you mean the old version?|Ý bạn là phiên bản cũ à?
+Do you mean this hole or that one?|Ý bạn là lỗ này hay lỗ kia?
+Do you mean next week?|Ý bạn là tuần sau à?
+Do you mean the front cover?|Ý bạn là mặt trước à?
+#It depends on ___.|Còn tùy vào ...|Trả lời khi chưa thể khẳng định.
+It depends on the material.|Còn tùy vào vật liệu.
+It depends on the budget.|Còn tùy vào ngân sách.
+It depends on the customer.|Còn tùy vào khách hàng.
+It depends on how many units we need.|Còn tùy vào chúng ta cần bao nhiêu sản phẩm.
+#I'll ___ and get back to you.|Tôi sẽ ... rồi phản hồi bạn.|Hứa phản hồi sau, rất hay dùng khi chưa có câu trả lời.
+I'll check with my team and get back to you.|Tôi sẽ hỏi nhóm của tôi rồi phản hồi bạn.
+I'll ask the supplier and get back to you.|Tôi sẽ hỏi nhà cung cấp rồi phản hồi bạn.
+I'll look at the data and get back to you.|Tôi sẽ xem dữ liệu rồi phản hồi bạn.
+I'll talk to my manager and get back to you.|Tôi sẽ nói với quản lý rồi phản hồi bạn.
+#Is it possible to ___?|Có thể ... không?|Hỏi khả năng một cách lịch sự.
+Is it possible to change the deadline?|Có thể đổi hạn chót không?
+Is it possible to use a thinner wall?|Có thể làm thành mỏng hơn không?
+Is it possible to get the samples earlier?|Có thể nhận mẫu sớm hơn không?
+Is it possible to make it in one piece?|Có thể làm nó liền một khối không?
+#The problem is that ___.|Vấn đề là ...|Nêu thẳng vấn đề.
+The problem is that the part is too heavy.|Vấn đề là chi tiết quá nặng.
+The problem is that we don't have enough time.|Vấn đề là chúng ta không đủ thời gian.
+The problem is that the cover gets too hot.|Vấn đề là nắp bị quá nóng.
+The problem is that the tooling is late.|Vấn đề là khuôn bị trễ.
+#Please make sure ___.|Vui lòng đảm bảo ...|Nhắc việc quan trọng.
+Please make sure you use the latest drawing.|Vui lòng đảm bảo bạn dùng bản vẽ mới nhất.
+Please make sure the power is off.|Vui lòng đảm bảo đã tắt nguồn.
+Please make sure all the screws are tight.|Vui lòng đảm bảo tất cả vít đã siết chặt.
+Please make sure everyone gets the file.|Vui lòng đảm bảo mọi người đều nhận được file.
+#Would you mind ___?|Phiền bạn ... được không?|Nhờ vả rất lịch sự. Sau mind là động từ thêm -ing.
+Would you mind checking my calculation?|Phiền bạn kiểm tra phép tính của tôi được không?
+Would you mind sending it again?|Phiền bạn gửi lại được không?
+Would you mind waiting a few minutes?|Phiền bạn đợi vài phút được không?
+Would you mind speaking a bit slower?|Phiền bạn nói chậm hơn một chút được không?
+#I'd like to ___.|Tôi muốn ...|Nói mong muốn một cách lịch sự trong họp.
+I'd like to ask a question.|Tôi muốn hỏi một câu.
+I'd like to add one more point.|Tôi muốn bổ sung một ý.
+I'd like to suggest another option.|Tôi muốn đề xuất một phương án khác.
+I'd like to confirm the order.|Tôi muốn xác nhận đơn hàng.
+#Have you ___ yet?|Bạn đã ... chưa?|Hỏi việc đã xong chưa.
+Have you finished the report yet?|Bạn đã làm xong báo cáo chưa?
+Have you sent the drawing yet?|Bạn đã gửi bản vẽ chưa?
+Have you talked to the customer yet?|Bạn đã nói chuyện với khách hàng chưa?
+Have you checked the samples yet?|Bạn đã kiểm tra mẫu chưa?
+#There's a problem with ___.|Có vấn đề với ...|Báo sự cố.
+There's a problem with the cooling.|Có vấn đề với phần tản nhiệt.
+There's a problem with the latest batch.|Có vấn đề với lô hàng mới nhất.
+There's a problem with the light pipe.|Có vấn đề với ống dẫn sáng.
+There's a problem with my computer.|Máy tính của tôi có vấn đề.
+#As soon as ___, I'll let you know.|Ngay khi ..., tôi sẽ báo bạn.|Hứa thông báo ngay khi có kết quả.
+As soon as I get the results, I'll let you know.|Ngay khi có kết quả, tôi sẽ báo bạn.
+As soon as the parts arrive, I'll let you know.|Ngay khi linh kiện đến, tôi sẽ báo bạn.
+As soon as the tool is fixed, I'll let you know.|Ngay khi khuôn được sửa xong, tôi sẽ báo bạn.
+As soon as the customer replies, I'll let you know.|Ngay khi khách hàng trả lời, tôi sẽ báo bạn.
