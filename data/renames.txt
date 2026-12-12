@@ -1,0 +1,38 @@
+Let's add a heat sink under the main chip.|Let's add a heat sink on top of the main chip.
+Can we discuss this offline?|Can we take this offline?
+Let me finish my point first.|Sorry, let me just finish this point.
+Let's look at it from the user's side.|Let's look at it from the user's point of view.
+The delay is caused by the late delivery of the tooling.|We're late because the tool came in late.
+Could you send me the file during the call?|Could you drop the file in the chat?
+What seems to be the problem?|What are you seeing on your side?
+My presentation is divided into three parts.|I'll cover three things today.
+We can't accept this change without approval.|Please don't make any changes without our approval.
+Please send us a corrective action report.|Please send us an 8D report by Friday.
+Let me introduce myself. I'm a mechanical engineer.|Quick intro: I'm Luc, the mechanical engineer on the Mesh project.
+I'll check the stack-up with the hardware team.|I'll check the height stack-up with the hardware team.
+I'm writing to follow up on my last email.|I'm just following up on my email from Monday.
+Please find the drawing attached.|I just sent you the drawing.
+I look forward to hearing from you.|Let me know what you think.
+I'd like to remind you that the deadline is tomorrow.|Just a reminder, the deadline is tomorrow.
+I've copied my manager on this email.|I've cc'd my manager.
+Thanks in advance for your help.|Thanks for looking into this.
+I have to go now. Talk to you later.|I've got to run. Talk to you later.
+Who will take care of this?|Who's going to own this?
+Does anyone have any other questions?|Anything else before we wrap up?
+From my point of view, the cost is too high.|Honestly, I think the cost is too high.
+I agree up to a point, but I have some concerns.|I partly agree, but I have a couple of concerns.
+Can we prioritize the urgent tasks first?|Can we do the urgent tasks first?
+We're waiting for approval from the customer.|We're still waiting on customer approval.
+The design is about eighty percent complete.|The design is about eighty percent done.
+The problem has been solved.|The issue is fixed now.
+Safety comes first. Please turn off the power.|Please unplug the unit before you open it.
+Is that clear?|Any questions on that?
+Could you send me the latest version of the drawing?|Could you send me the latest drawing?
+The part is warped after molding.|The part warps after molding.
+Can you move the gate to a hidden area?|Can you move the gate to a non-cosmetic area?
+Is this material UL certified?|Does this material have a UL yellow card?
+Could you send us a quotation for these parts?|Could you send us a quote for these parts?
+Some of the parts don't meet our specifications.|Some of the parts are out of spec.
+I'm afraid the manager is in a meeting. Can I take a message?|Who's the right person to talk to about the tooling?
+Could I borrow your laptop for a moment?|Could I borrow your caliper for a minute?
+Can you give me a hand with this box?|Can you give me a hand with the drop tester?

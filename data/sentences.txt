@@ -1,357 +1,394 @@
 @greet|Chào hỏi & xã giao
-Good morning. How's it going?|Chào buổi sáng. Mọi việc thế nào?|How's it going
-Pretty good, thanks. How about you?|Khá ổn, cảm ơn. Còn bạn thì sao?|How about you
-Not bad. A bit busy this week.|Cũng được. Tuần này hơi bận.|
-How was your weekend?|Cuối tuần của bạn thế nào?|How was your
-It was nice and relaxing.|Cuối tuần vui và thư giãn lắm.|
-Long time no see. How have you been?|Lâu rồi không gặp. Dạo này bạn thế nào?|How have you been
-Nice to meet you. I'm Luc from the product design team.|Rất vui được gặp bạn. Tôi là Lực, nhóm thiết kế sản phẩm.|I'm ... from
-Let me introduce myself. I'm a mechanical engineer.|Cho tôi tự giới thiệu. Tôi là kỹ sư cơ khí.|Let me introduce myself
-I design enclosures for Wi-Fi routers and smart home devices.|Tôi thiết kế vỏ cho router Wi-Fi và thiết bị nhà thông minh.|I design
-I've been working here for about five years.|Tôi làm ở đây khoảng năm năm rồi.|I've been working
-I'm in charge of the mechanical design for the new Mesh router.|Tôi phụ trách thiết kế cơ khí cho router Mesh mới.|I'm in charge of
-What do you do here?|Bạn làm công việc gì ở đây?|
-Which team are you on?|Bạn ở nhóm nào?|
-Did you have a good trip?|Chuyến đi của bạn ổn chứ?|
-Is this your first time in Vietnam?|Đây là lần đầu bạn đến Việt Nam à?|
-Can I get you some coffee or tea?|Bạn uống cà phê hay trà không?|Can I get you
-Please have a seat.|Mời bạn ngồi.|
-Sorry I'm late. The traffic was terrible.|Xin lỗi tôi đến muộn. Đường tắc kinh khủng.|Sorry I'm late
-No worries. We've just started.|Không sao. Chúng tôi vừa mới bắt đầu.|No worries
-Thanks for your help today.|Cảm ơn bạn đã giúp hôm nay.|Thanks for
-You're welcome. Anytime.|Không có gì. Lúc nào cũng được.|
-I really appreciate it.|Tôi thật sự rất cảm kích.|I really appreciate
-Have a nice weekend.|Chúc cuối tuần vui vẻ.|
-See you tomorrow.|Hẹn gặp bạn ngày mai.|
-I have to go now. Talk to you later.|Giờ tôi phải đi rồi. Nói chuyện sau nhé.|Talk to you later
-Are you free for lunch today?|Hôm nay bạn rảnh ăn trưa không?|Are you free
-Let's grab a coffee sometime.|Hôm nào đi uống cà phê nhé.|Let's grab
-Congratulations on the launch!|Chúc mừng sản phẩm ra mắt!|Congratulations on
-Sorry, I didn't catch your name.|Xin lỗi, tôi chưa nghe rõ tên bạn.|I didn't catch
-Say hello to your team for me.|Cho tôi gửi lời chào đến nhóm của bạn.|
+Good morning. How's it going?|Chào buổi sáng. Mọi việc thế nào?|How's it going|Morning. How are you doing?;Good morning. How are things?|mọi việc thế nào
+Pretty good, thanks. How about you?|Khá ổn, cảm ơn. Còn bạn thì sao?|How about you|Pretty good, thanks. And you?;Doing well, thanks. How about you?|còn bạn thì sao
+Not bad. A bit busy this week.|Cũng được. Tuần này hơi bận.|A bit busy|Not too bad. Pretty busy this week.;I'm okay. Kind of busy this week.|hơi bận
+How was your weekend?|Cuối tuần của bạn thế nào?|How was your|How did your weekend go?;Did you have a good weekend?|... của bạn thế nào
+It was nice and relaxing.|Cuối tuần vui và thư giãn lắm.|nice and relaxing|It was really relaxing.;It was great. Very relaxing.|vui và thư giãn
+Long time no see. How have you been?|Lâu rồi không gặp. Dạo này bạn thế nào?|How have you been|It's been a while. How have you been?;Long time no see. How are things?|dạo này bạn thế nào
+Nice to meet you. I'm Luc from the product design team.|Rất vui được gặp bạn. Tôi là Lực, nhóm thiết kế sản phẩm.|I'm Luc from|Nice to meet you. I'm Luc, from product design.;Good to meet you. I'm Luc from the product design team.|tôi là Lực, ở bên
+Quick intro: I'm Luc, the mechanical engineer on the Mesh project.|[đầu cuộc họp] Giới thiệu nhanh: tôi là Luc, kỹ sư cơ khí của dự án Mesh.|Quick intro|Just a quick intro: I'm Luc, the mechanical engineer on the Mesh project.|giới thiệu nhanh
+I design enclosures for Wi-Fi routers and smart home devices.|Tôi thiết kế vỏ cho router Wi-Fi và thiết bị nhà thông minh.|I design|I work on enclosures for Wi-Fi routers and smart home devices.|tôi thiết kế
+I've been working here for about five years.|Tôi làm ở đây khoảng năm năm rồi.|I've been working|I've been here for about five years.;I've worked here for about five years.|tôi đã làm (ở đây) được
+I'm in charge of the mechanical design for the new Mesh router.|Tôi phụ trách thiết kế cơ khí cho router Mesh mới.|I'm in charge of|I'm responsible for the mechanical design for the new Mesh router.;I handle the mechanical design for the new Mesh router.|tôi phụ trách
+What do you do here?|[gặp đồng nghiệp mới] Bạn làm công việc gì ở đây?|What do you do|What's your role here?;What do you work on here?|bạn làm công việc gì
+Which team are you on?|[gặp đồng nghiệp mới] Bạn ở nhóm nào?|Which team|What team are you on?;Which team are you in?|nhóm nào
+Did you have a good trip?|[đón khách đến công ty] Chuyến đi của bạn ổn chứ?|a good trip|How was your trip?;Was your trip okay?|chuyến đi suôn sẻ
+Is this your first time in Vietnam?|[đón khách nước ngoài] Đây là lần đầu bạn đến Việt Nam à?|your first time|Is this your first visit to Vietnam?;Is it your first time in Vietnam?|lần đầu (của bạn)
+Can I get you some coffee or tea?|[khách đến công ty] Bạn uống cà phê hay trà không?|Can I get you|Would you like some coffee or tea?;Can I get you something to drink? Coffee or tea?|tôi lấy cho bạn ... nhé
+Please have a seat.|[khách vào phòng họp] Mời bạn ngồi.|have a seat|Have a seat, please.;Please take a seat.|mời ngồi
+Sorry I'm late. The traffic was terrible.|Xin lỗi tôi đến muộn. Đường tắc kinh khủng.|Sorry I'm late|Sorry I'm late. Traffic was really bad.;Sorry for being late. The traffic was awful.|xin lỗi tôi đến muộn
+No worries. We've just started.|Không sao. Chúng tôi vừa mới bắt đầu.|No worries|No problem. We just started.;Don't worry. We've only just started.|không sao đâu
+Thanks for your help today.|Cảm ơn bạn đã giúp hôm nay.|Thanks for|Thanks for helping me out today.;Thank you for your help today.|cảm ơn vì
+You're welcome. Anytime.|[đáp lại lời cảm ơn] Không có gì. Lúc nào cũng được.|Anytime|No problem. Anytime.;My pleasure. Anytime.|lúc nào cũng được
+I really appreciate it.|Cảm ơn bạn nhiều lắm.|I really appreciate|Thanks so much. I really appreciate it.;I really appreciate your help.|tôi thật sự cảm ơn
+Have a nice weekend.|Chúc cuối tuần vui vẻ.|nice weekend|Have a good weekend.;Enjoy your weekend.|cuối tuần vui vẻ
+See you tomorrow.|Hẹn gặp bạn ngày mai.|See you|I'll see you tomorrow.;See you tomorrow, then.|hẹn gặp
+I've got to run. Talk to you later.|Tôi phải đi đây. Nói chuyện sau nhé.|I've got to run|I have to go now. Talk to you later.;I need to go. Talk to you later.|tôi phải đi đây
+Are you free for lunch today?|Hôm nay bạn rảnh ăn trưa không?|Are you free|Do you want to grab lunch today?;Are you free for lunch?|bạn có rảnh
+Let's grab a coffee sometime.|Hôm nào đi uống cà phê nhé.|Let's grab|We should grab a coffee sometime.;Let's get coffee sometime.|mình đi (uống) ... nhé
+Congratulations on the launch!|Chúc mừng sản phẩm ra mắt!|Congratulations on|Congrats on the launch!;Congratulations on the product launch!|chúc mừng (về)
+Sorry, I didn't catch your name.|Xin lỗi, tôi chưa nghe rõ tên bạn.|I didn't catch|Sorry, what was your name again?;Sorry, I missed your name.|tôi chưa nghe rõ
+Say hello to your team for me.|Cho tôi gửi lời chào đến nhóm của bạn.|Say hello to|Say hi to your team for me.;Please say hello to your team for me.|gửi lời chào đến
 @meet|Điều phối cuộc họp
-Shall we get started?|Chúng ta bắt đầu nhé?|Shall we
-Thanks, everyone, for coming today.|Cảm ơn mọi người đã đến hôm nay.|Thanks, everyone, for
-The purpose of this meeting is to review the project schedule.|Mục đích cuộc họp này là xem lại tiến độ dự án.|The purpose of this meeting is to
-We have three items on the agenda today.|Hôm nay chúng ta có ba nội dung cần bàn.|on the agenda
-Let's start with the first item.|Hãy bắt đầu với nội dung đầu tiên.|Let's start with
-Let's move on to the next point.|Chúng ta chuyển sang ý tiếp theo.|Let's move on to
-We have about thirty minutes, so let's keep it short.|Chúng ta có khoảng ba mươi phút, nên nói ngắn gọn nhé.|let's keep it short
-Is everyone here?|Mọi người đến đủ chưa?|
-We're still waiting for the RF team. Let's give them a few minutes.|Chúng ta vẫn đang chờ nhóm RF. Đợi họ vài phút nhé.|give them a few minutes
-Could you take the minutes today?|Hôm nay bạn ghi biên bản họp được không?|take the minutes
-Who would like to go first?|Ai muốn trình bày trước?|
-Could you give us a quick update?|Bạn cập nhật nhanh cho mọi người được không?|give us a quick update
-Let's hear from the hardware team.|Hãy nghe ý kiến của nhóm phần cứng.|Let's hear from
-I'm afraid we're running out of time.|Tôi e là chúng ta sắp hết giờ rồi.|running out of time
-Let's get back to the main topic.|Chúng ta quay lại chủ đề chính nhé.|get back to
-Can we discuss this offline?|Việc này mình bàn riêng sau được không?|discuss this offline
-Let's park this for now and come back to it later.|Tạm gác việc này lại, lát nữa quay lại sau.|park this
-To sum up, we agreed on three things.|Tóm lại, chúng ta đã thống nhất ba điểm.|To sum up
-Let me go over the action items.|Để tôi điểm lại các đầu việc cần làm.|go over the action items
-Who will take care of this?|Ai sẽ phụ trách việc này?|take care of
-Can you have it done by Friday?|Bạn làm xong trước thứ Sáu được không?|have it done by
-Let's schedule a follow-up meeting next week.|Hãy lên lịch họp tiếp theo vào tuần sau.|follow-up meeting
-I'll send out the meeting notes this afternoon.|Chiều nay tôi sẽ gửi biên bản họp.|I'll send out
-Does anyone have any other questions?|Còn ai có câu hỏi nào khác không?|
-Thank you all. That's it for today.|Cảm ơn mọi người. Hôm nay đến đây thôi.|That's it for today
+Shall we get started?|Chúng ta bắt đầu nhé?|Shall we|Should we get started?;Shall we begin?|chúng ta ... nhé?
+Thanks, everyone, for coming today.|Cảm ơn mọi người đã đến hôm nay.|Thanks, everyone, for|Thanks for coming today, everyone.;Thank you all for coming today.|cảm ơn mọi người đã
+The purpose of this meeting is to review the project schedule.|Mục đích cuộc họp này là xem lại tiến độ dự án.|The purpose of this meeting is to|The goal of this meeting is to review the project schedule.;Today we're here to review the project schedule.|mục đích cuộc họp này là
+We have three items on the agenda today.|Hôm nay chúng ta có ba nội dung cần bàn.|on the agenda|There are three items on the agenda today.;We've got three things on the agenda today.|trong nội dung cuộc họp
+Let's start with the first item.|Hãy bắt đầu với nội dung đầu tiên.|Let's start with|Let's begin with the first item.;Let's kick off with the first item.|hãy bắt đầu với
+Let's move on to the next point.|Chúng ta chuyển sang ý tiếp theo.|Let's move on to|Let's go on to the next point.;Moving on to the next point.|chuyển sang
+We have about thirty minutes, so let's keep it short.|Chúng ta có khoảng ba mươi phút, nên nói ngắn gọn nhé.|let's keep it short|We've got about thirty minutes, so let's keep it brief.|nói ngắn gọn nhé
+Is everyone here?|[đầu cuộc họp] Mọi người đến đủ chưa?|everyone here|Is everybody here?;Are we all here?|mọi người đến đủ
+We're still waiting for the RF team. Let's give them a few minutes.|Chúng ta vẫn đang chờ nhóm RF. Đợi họ vài phút nhé.|give them a few minutes||đợi họ vài phút
+Could you take the minutes today?|Hôm nay bạn ghi biên bản họp được không?|take the minutes|Can you take the minutes today?;Could you take notes today?|ghi biên bản họp
+Who would like to go first?|[điều phối cuộc họp] Ai muốn trình bày trước?|go first|Who wants to go first?;Who'd like to start?|trình bày trước
+Could you give us a quick update?|Bạn cập nhật nhanh cho mọi người được không?|give us a quick update|Can you give us a quick update?;Could you give us a quick status update?|cập nhật nhanh cho mọi người
+Let's hear from the hardware team.|Giờ mời nhóm phần cứng nói nhé.|Let's hear from|Hardware team, over to you.;Let's hear from hardware next.|mời ... nói
+I'm afraid we're running out of time.|Tôi e là chúng ta sắp hết giờ rồi.|running out of time|I'm afraid we're almost out of time.;Sorry, we're running out of time.|sắp hết giờ
+Let's get back to the main topic.|Chúng ta quay lại chủ đề chính nhé.|get back to|Let's get back on topic.;Let's go back to the main topic.|quay lại
+Can we take this offline?|Việc này mình bàn riêng sau được không?|take this offline|Can we discuss this offline?;Let's take this offline.|bàn riêng sau
+Let's park this for now and come back to it later.|Tạm gác việc này lại, lát nữa quay lại sau.|park this|Let's put this aside for now and come back to it later.|tạm gác việc này
+To sum up, we agreed on three things.|Tóm lại, chúng ta đã thống nhất ba điểm.|To sum up|To summarize, we agreed on three things.;So, to sum up, we agreed on three things.|tóm lại
+Let me go over the action items.|Để tôi điểm lại các đầu việc cần làm.|go over the action items|Let me run through the action items.;Let's go over the action items.|điểm lại các đầu việc
+Who's going to own this?|Ai sẽ phụ trách việc này?|own this|Who will take care of this?;Who's going to take this on?|phụ trách việc này
+Can you have it done by Friday?|Bạn làm xong trước thứ Sáu được không?|have it done by|Can you get it done by Friday?;Could you finish it by Friday?|làm xong trước
+Let's schedule a follow-up meeting next week.|Hãy lên lịch họp tiếp theo vào tuần sau.|follow-up meeting|Let's set up a follow-up meeting next week.|cuộc họp tiếp theo
+I'll send out the meeting notes this afternoon.|Chiều nay tôi sẽ gửi biên bản họp.|I'll send out|I'll send the meeting notes this afternoon.;I'll share the meeting notes this afternoon.|tôi sẽ gửi (cho mọi người)
+Anything else before we wrap up?|Còn gì nữa không trước khi mình kết thúc?|before we wrap up|Any other questions before we wrap up?;Is there anything else before we finish?|trước khi mình kết thúc
+Thank you all. That's it for today.|Cảm ơn mọi người. Hôm nay đến đây thôi.|That's it for today|Thanks, everyone. That's all for today.;Thanks, everyone. That's it for today.|hôm nay đến đây thôi
 @opinion|Nêu ý kiến, đồng ý, phản đối
-In my opinion, we should test it again.|Theo tôi, chúng ta nên thử lại.|In my opinion
-I think we should focus on reliability first.|Tôi nghĩ chúng ta nên tập trung vào độ tin cậy trước.|I think we should
-From my point of view, the cost is too high.|Theo quan điểm của tôi, chi phí quá cao.|From my point of view
-I totally agree with you.|Tôi hoàn toàn đồng ý với bạn.|I totally agree
-That's a good point.|Ý đó hay đấy.|
-You're right about that.|Bạn nói đúng về điểm đó.|You're right about
-I agree up to a point, but I have some concerns.|Tôi đồng ý ở mức độ nào đó, nhưng tôi có vài băn khoăn.|I agree up to a point
-I see what you mean, but I'm not sure it will work.|Tôi hiểu ý bạn, nhưng tôi không chắc cách đó hiệu quả.|I see what you mean, but
-I'm afraid I don't agree with that.|Tôi e là tôi không đồng ý với điều đó.|I'm afraid I don't agree
-I'm not sure that's the best option.|Tôi không chắc đó là phương án tốt nhất.|I'm not sure
-Have we considered other options?|Chúng ta đã xem xét phương án khác chưa?|Have we considered
-What if we change the material?|Nếu chúng ta đổi vật liệu thì sao?|What if we
-How about using a standard part instead?|Hay là dùng chi tiết tiêu chuẩn thay thế?|How about
-I'd like to suggest a different approach.|Tôi muốn đề xuất một cách tiếp cận khác.|I'd like to suggest
-Can I add something here?|Tôi bổ sung một chút được không?|Can I add something
-Sorry to interrupt, but I have a quick question.|Xin lỗi cắt ngang, nhưng tôi có một câu hỏi nhanh.|Sorry to interrupt
-Let me finish my point first.|Để tôi nói hết ý đã.|
-The main reason is that the tooling lead time is too long.|Lý do chính là thời gian làm khuôn quá dài.|The main reason is that
-The advantage is that it's cheaper and easier to assemble.|Ưu điểm là nó rẻ hơn và dễ lắp ráp hơn.|The advantage is that
-The downside is that it takes more time.|Nhược điểm là nó tốn nhiều thời gian hơn.|The downside is that
-It depends on the budget.|Cái đó còn tùy vào ngân sách.|It depends on
-I need more data before I can decide.|Tôi cần thêm dữ liệu trước khi quyết định.|
-That makes sense to me.|Tôi thấy hợp lý.|That makes sense
-I'm with you on this one.|Về việc này tôi đứng về phía bạn.|
-Let's go with option B.|Chúng ta chọn phương án B nhé.|Let's go with
-I can live with that.|Tôi chấp nhận được.|
-Can we meet halfway?|Chúng ta mỗi bên nhường một chút được không?|meet halfway
-To be honest, I don't think we can make it on time.|Thành thật mà nói, tôi không nghĩ chúng ta kịp tiến độ.|To be honest
-Let's look at it from the user's side.|Hãy nhìn vấn đề từ phía người dùng.|Let's look at it from
-Are we all on the same page?|Mọi người đã hiểu giống nhau chưa?|on the same page
+In my opinion, we should test it again.|Theo tôi, chúng ta nên thử lại.|In my opinion|I think we should test it again.;In my view, we should test it again.|theo tôi
+I think we should focus on reliability first.|Tôi nghĩ chúng ta nên tập trung vào độ tin cậy trước.|I think we should|I think reliability should come first.;I'd focus on reliability first.|tôi nghĩ chúng ta nên
+Honestly, I think the cost is too high.|Thật lòng, tôi thấy chi phí cao quá.|Honestly, I think|To be honest, the cost is too high.;Honestly, the cost seems too high.|thật lòng, tôi thấy
+I totally agree with you.|Tôi hoàn toàn đồng ý với bạn.|I totally agree|I completely agree with you.;I couldn't agree more.|hoàn toàn đồng ý
+That's a good point.|[nghe đồng nghiệp góp ý] Ý đó hay đấy.|a good point|Good point.;That's a fair point.|ý hay
+You're right about that.|Bạn nói đúng về điểm đó.|You're right about|You're right on that.;Yeah, you're right about that.|bạn nói đúng về
+I partly agree, but I have a couple of concerns.|Tôi đồng ý một phần, nhưng tôi có vài băn khoăn.|I partly agree|I agree to some extent, but I have a couple of concerns.;I agree up to a point, but I have some concerns.|tôi đồng ý một phần
+I see what you mean, but I'm not sure it will work.|Tôi hiểu ý bạn, nhưng tôi không chắc cách đó hiệu quả.|I see what you mean, but|I get what you mean, but I'm not sure it'll work.;I see your point, but I'm not sure it will work.|tôi hiểu ý bạn, nhưng
+I'm afraid I don't agree with that.|Tôi e là tôi không đồng ý với điều đó.|I'm afraid I don't agree|I'm afraid I disagree.;Sorry, but I don't agree with that.|tôi e là tôi không đồng ý
+I'm not sure that's the best option.|Tôi không chắc đó là phương án tốt nhất.|I'm not sure|I'm not convinced that's the best option.;I'm not sure that's our best option.|tôi không chắc
+Have we considered other options?|Chúng ta đã xem xét phương án khác chưa?|Have we considered|Have we looked at other options?;Did we consider any other options?|đã xem xét ... chưa
+What if we change the material?|Nếu chúng ta đổi vật liệu thì sao?|What if we|What if we use a different material?;What about changing the material?|nếu chúng ta ... thì sao
+How about using a standard part instead?|Hay là dùng chi tiết tiêu chuẩn thay thế?|How about|Why don't we use a standard part instead?;What about using a standard part instead?|hay là
+I'd like to suggest a different approach.|Tôi muốn đề xuất một cách tiếp cận khác.|I'd like to suggest|Can I suggest a different approach?;I'd like to propose a different approach.|tôi muốn đề xuất
+Can I add something here?|[trong cuộc họp] Tôi bổ sung một chút được không?|Can I add something|Could I add something here?;Can I just add something?|tôi bổ sung một chút
+Sorry to interrupt, but I have a quick question.|Xin lỗi cắt ngang, nhưng tôi có một câu hỏi nhanh.|Sorry to interrupt|Sorry to cut in, but I have a quick question.;Sorry to interrupt. Quick question.|xin lỗi cắt ngang
+Sorry, let me just finish this point.|[khi bị cắt ngang] Xin lỗi, để tôi nói nốt ý này đã.|let me just finish|Sorry, can I just finish this point?;Sorry, let me just finish my point.|để tôi nói nốt
+The main reason is that the tooling lead time is too long.|Lý do chính là thời gian làm khuôn quá dài.|The main reason is that|The main reason is the tooling lead time is too long.;Mainly because the tooling lead time is too long.|lý do chính là
+The advantage is that it's cheaper and easier to assemble.|Ưu điểm là nó rẻ hơn và dễ lắp ráp hơn.|The advantage is that|The good thing is it's cheaper and easier to assemble.|ưu điểm là
+The downside is that it takes more time.|Nhược điểm là nó tốn nhiều thời gian hơn.|The downside is that|The downside is it takes longer.;The drawback is that it takes more time.|nhược điểm là
+It depends on the budget.|Cái đó còn tùy vào ngân sách.|It depends on|That depends on the budget.;It really depends on the budget.|còn tùy vào
+I need more data before I can decide.|Tôi cần thêm dữ liệu trước khi quyết định.|more data|I need more data before I decide.;I can't decide without more data.|thêm dữ liệu
+That makes sense to me.|Tôi thấy hợp lý.|That makes sense|That makes sense.;Makes sense to me.|hợp lý
+I'm with you on this one.|[khi đang tranh luận] Về việc này tôi đứng về phía bạn.|I'm with you|I agree with you on this one.;I'm on your side on this one.|tôi đứng về phía bạn
+Let's go with option B.|Chúng ta chọn phương án B nhé.|Let's go with|Let's go for option B.;I say we go with option B.|chúng ta chọn ... nhé
+I can live with that.|[nhượng bộ một chút] Tôi chấp nhận được.|live with that|I'm fine with that.;I'm okay with that.|chấp nhận được
+Can we meet halfway?|[đàm phán] Chúng ta mỗi bên nhường một chút được không?|meet halfway|Can we meet in the middle?;Could we meet halfway?|mỗi bên nhường một chút
+To be honest, I don't think we can make it on time.|Thành thật mà nói, tôi không nghĩ chúng ta kịp tiến độ.|To be honest|Honestly, I don't think we can make it on time.;To be honest, I don't think we'll make it on time.|thành thật mà nói
+Let's look at it from the user's point of view.|Hãy nhìn vấn đề từ góc độ người dùng.|from the user's point of view|Let's look at it from the user's perspective.;Let's think about it from the user's point of view.|từ góc độ người dùng
+Are we all on the same page?|Mọi người đã hiểu giống nhau chưa?|on the same page|Is everyone on the same page?;Are we all aligned?|hiểu giống nhau
 @clarify|Hỏi lại & làm rõ
-Sorry, could you say that again?|Xin lỗi, bạn nói lại được không?|could you say that again
-Could you speak a little more slowly, please?|Bạn nói chậm hơn một chút được không?|a little more slowly
-Sorry, I didn't quite catch that.|Xin lỗi, tôi chưa nghe rõ lắm.|I didn't quite catch that
-What do you mean by "keep-out zone"?|Ý bạn "keep-out zone" là gì?|What do you mean by
-Could you give me an example?|Bạn cho tôi một ví dụ được không?|Could you give me
-Could you walk me through the process?|Bạn giải thích từng bước quy trình cho tôi được không?|Could you walk me through
-So what you're saying is we need more time?|Vậy ý bạn là chúng ta cần thêm thời gian?|So what you're saying is
-Just to make sure I understand, you need two samples, right?|Để chắc là tôi hiểu đúng, bạn cần hai mẫu, phải không?|Just to make sure I understand
-Let me check if I've got this right.|Để tôi kiểm tra xem mình hiểu đúng chưa.|got this right
-Do you mean the top cover or the bottom cover?|Ý bạn là nắp trên hay nắp dưới?|Do you mean
-Could you be more specific?|Bạn nói cụ thể hơn được không?|be more specific
-How do you spell that?|Từ đó đánh vần thế nào?|
-Could you put that in writing for me?|Bạn ghi lại bằng văn bản cho tôi được không?|put that in writing
-Can you show me on the drawing?|Bạn chỉ cho tôi trên bản vẽ được không?|Can you show me
-Sorry, I'm not familiar with that term.|Xin lỗi, tôi không quen với thuật ngữ đó.|I'm not familiar with
-What does that abbreviation stand for?|Chữ viết tắt đó nghĩa là gì?|stand for
-Does that make sense?|Như vậy có dễ hiểu không?|Does that make sense
-Is that clear?|Như vậy đã rõ chưa?|
-Let me explain it another way.|Để tôi giải thích theo cách khác.|Let me explain
-What I mean is we need to change the design.|Ý tôi là chúng ta cần thay đổi thiết kế.|What I mean is
-In other words, it's not ready yet.|Nói cách khác, nó vẫn chưa sẵn sàng.|In other words
-Sorry, the connection is bad. Could you repeat the last part?|Xin lỗi, đường truyền kém. Bạn nhắc lại đoạn cuối được không?|repeat the last part
-When you say "soon", do you mean this week?|Khi bạn nói "sớm", ý bạn là trong tuần này à?|When you say
-Which version of the drawing are we talking about?|Chúng ta đang nói về phiên bản bản vẽ nào?|
-Sorry, my English isn't perfect. Please bear with me.|Xin lỗi, tiếng Anh của tôi chưa tốt. Mong bạn thông cảm.|bear with me
+Sorry, could you say that again?|Xin lỗi, bạn nói lại được không?|could you say that again|Sorry, could you repeat that?;Sorry, can you say that again?|bạn nói lại được không
+Could you speak a little more slowly, please?|Bạn nói chậm hơn một chút được không?|a little more slowly|Could you slow down a little, please?;Can you speak a bit more slowly, please?|chậm hơn một chút
+Sorry, I didn't quite catch that.|Xin lỗi, tôi chưa nghe rõ lắm.|I didn't quite catch that|Sorry, I missed that.;Sorry, I didn't catch that.|tôi chưa nghe rõ lắm
+What do you mean by "keep-out zone"?|Ý bạn "keep-out zone" là gì?|What do you mean by|What does "keep-out zone" mean?|ý bạn ... là gì
+Could you give me an example?|Bạn cho tôi một ví dụ được không?|Could you give me|Can you give me an example?;Could you give me an example of that?|bạn cho tôi ... được không
+Could you walk me through the process?|Bạn giải thích từng bước quy trình cho tôi được không?|Could you walk me through|Can you walk me through the process?;Could you take me through the process step by step?|giải thích từng bước cho tôi
+So what you're saying is we need more time?|Vậy ý bạn là chúng ta cần thêm thời gian?|So what you're saying is|So you're saying we need more time?;So basically we need more time?|vậy ý bạn là
+Just to make sure I understand, you need two samples, right?|Để chắc là tôi hiểu đúng, bạn cần hai mẫu, phải không?|Just to make sure I understand|Just to confirm, you need two samples, right?;Just so I'm clear, you need two samples, right?|để chắc là tôi hiểu đúng
+Let me check if I've got this right.|Để tôi kiểm tra xem mình hiểu đúng chưa.|got this right|Let me make sure I've got this right.;Let me see if I got this right.|hiểu đúng
+Do you mean the top cover or the bottom cover?|Ý bạn là nắp trên hay nắp dưới?|Do you mean|Are you talking about the top cover or the bottom cover?;Is that the top cover or the bottom cover?|ý bạn là
+Could you be more specific?|Bạn nói cụ thể hơn được không?|be more specific|Can you be more specific?;Could you be a bit more specific?|nói cụ thể hơn
+How do you spell that?|[hỏi tên hoặc từ lạ] Từ đó đánh vần thế nào?|spell that|Could you spell that for me?;How is that spelled?|đánh vần từ đó
+Could you put that in writing for me?|Bạn ghi lại bằng văn bản cho tôi được không?|put that in writing|Could you send that to me in writing?;Can you put that in writing for me?|ghi lại bằng văn bản
+Can you show me on the drawing?|Bạn chỉ cho tôi trên bản vẽ được không?|Can you show me|Could you show me on the drawing?;Can you point it out on the drawing?|bạn chỉ cho tôi
+Sorry, I'm not familiar with that term.|Xin lỗi, tôi không quen với thuật ngữ đó.|I'm not familiar with|Sorry, I don't know that term.;Sorry, that term is new to me.|tôi không quen với
+What does that abbreviation stand for?|Chữ viết tắt đó nghĩa là gì?|stand for|What does that stand for?;What's that abbreviation short for?|là viết tắt của
+Does that make sense?|[sau khi giải thích] Như vậy có dễ hiểu không?|Does that make sense|Does that make sense to you?;Does that all make sense?|như vậy có dễ hiểu không
+Any questions on that?|[sau khi giải thích] Phần đó có ai hỏi gì không?|Any questions on|Any questions about that?;Does anyone have questions on that?|có ai hỏi gì về
+Let me explain it another way.|Để tôi giải thích theo cách khác.|Let me explain|Let me put it another way.;Let me try explaining it another way.|để tôi giải thích
+What I mean is we need to change the design.|Ý tôi là chúng ta cần thay đổi thiết kế.|What I mean is|What I'm saying is we need to change the design.;I mean, we need to change the design.|ý tôi là
+In other words, it's not ready yet.|Nói cách khác, nó vẫn chưa sẵn sàng.|In other words|In other words, it isn't ready yet.;So basically, it's not ready yet.|nói cách khác
+Sorry, the connection is bad. Could you repeat the last part?|[họp online] Xin lỗi, đường truyền kém. Bạn nhắc lại đoạn cuối được không?|repeat the last part|Sorry, the line is bad. Could you repeat the last part?;Sorry, bad connection. Can you say the last part again?|nhắc lại đoạn cuối
+When you say "soon", do you mean this week?|Khi bạn nói "sớm", ý bạn là trong tuần này à?|When you say|By "soon", do you mean this week?|khi bạn nói
+Which version of the drawing are we talking about?|Chúng ta đang nói về phiên bản bản vẽ nào?|Which version|Which version of the drawing do you mean?;Which drawing revision are we talking about?|phiên bản nào
+Sorry, my English isn't perfect. Please bear with me.|Xin lỗi, tiếng Anh của tôi chưa tốt. Mong bạn thông cảm.|bear with me|Sorry, my English isn't great. Please bear with me.|mong bạn thông cảm
 @progress|Tiến độ & deadline
-We're on track to finish by the end of the month.|Chúng ta đang đúng tiến độ để xong vào cuối tháng.|on track
-We're a bit behind schedule.|Chúng ta đang hơi chậm tiến độ.|behind schedule
-We're ahead of schedule.|Chúng ta đang vượt tiến độ.|ahead of schedule
-The design is about eighty percent complete.|Thiết kế đã hoàn thành khoảng tám mươi phần trăm.|percent complete
-I've finished the 3D model, and now I'm working on the drawings.|Tôi đã xong mô hình 3D, giờ đang làm bản vẽ.|now I'm working on
-I'm still working on it.|Tôi vẫn đang làm việc đó.|
-It's almost done.|Sắp xong rồi.|
-I'll get it done by tomorrow morning.|Tôi sẽ làm xong trước sáng mai.|get it done by
-When is the deadline?|Hạn chót là khi nào?|
-The deadline is next Friday.|Hạn chót là thứ Sáu tuần sau.|The deadline is
-Can we push the deadline back a week?|Chúng ta lùi hạn chót thêm một tuần được không?|push the deadline back
-We need more time to finish the testing.|Chúng ta cần thêm thời gian để hoàn thành thử nghiệm.|We need more time to
-The delay is caused by the late delivery of the tooling.|Việc chậm trễ là do khuôn giao muộn.|is caused by
-We're waiting for approval from the customer.|Chúng tôi đang chờ khách hàng phê duyệt.|waiting for approval
-As soon as I get the data, I'll let you know.|Ngay khi có dữ liệu, tôi sẽ báo bạn.|As soon as
-I'll keep you posted.|Tôi sẽ cập nhật thường xuyên cho bạn.|keep you posted
-What's the status of the new housing?|Vỏ mới đang đến đâu rồi?|What's the status of
-Where are we with the prototype?|Mẫu thử đang đến bước nào rồi?|Where are we with
-Everything is going according to plan.|Mọi thứ đang theo đúng kế hoạch.|according to plan
-We've run into a small problem.|Chúng tôi gặp một vấn đề nhỏ.|run into
-It's going to take longer than expected.|Việc này sẽ mất thời gian hơn dự kiến.|longer than expected
-My priority this week is the customer drawing.|Ưu tiên tuần này của tôi là bản vẽ cho khách hàng.|My priority this week is
-I have too much on my plate right now.|Hiện giờ tôi đang ôm quá nhiều việc.|too much on my plate
-Can we prioritize the urgent tasks first?|Chúng ta ưu tiên các việc gấp trước được không?|prioritize
-I'll follow up with the supplier today.|Hôm nay tôi sẽ liên hệ lại với nhà cung cấp.|follow up with
-I'll double-check and get back to you.|Tôi sẽ kiểm tra lại và phản hồi bạn.|get back to you
-The trial run is scheduled for Monday.|Chạy thử được lên lịch vào thứ Hai.|is scheduled for
-We completed the first build yesterday.|Hôm qua chúng tôi đã hoàn thành đợt build đầu tiên.|
-The next step is to make a prototype.|Bước tiếp theo là làm mẫu thử.|The next step is to
-Let me know if anything changes.|Có gì thay đổi thì báo tôi nhé.|Let me know if
+We're on track to finish by the end of the month.|Chúng ta đang đúng tiến độ để xong vào cuối tháng.|on track|We're on schedule to finish by the end of the month.;We're on track to be done by the end of the month.|đúng tiến độ
+We're a bit behind schedule.|Chúng ta đang hơi chậm tiến độ.|behind schedule|We're running a bit behind schedule.;We're a little behind schedule.|chậm tiến độ
+We're ahead of schedule.|Chúng ta đang vượt tiến độ.|ahead of schedule|We're running ahead of schedule.|vượt tiến độ
+The design is about eighty percent done.|Thiết kế xong khoảng tám mươi phần trăm rồi.|percent done|The design is about eighty percent complete.;We're about eighty percent done with the design.|xong ... phần trăm
+I've finished the 3D model, and now I'm working on the drawings.|Tôi đã xong mô hình 3D, giờ đang làm bản vẽ.|now I'm working on||giờ tôi đang làm
+I'm still working on it.|[khi bị hỏi tiến độ] Tôi vẫn đang làm việc đó.|still working on it|I'm still on it.;It's still in progress.|vẫn đang làm
+It's almost done.|[khi bị hỏi tiến độ] Sắp xong rồi.|almost done|It's nearly done.;It's almost finished.|sắp xong
+I'll get it done by tomorrow morning.|Tôi sẽ làm xong trước sáng mai.|get it done by|I'll have it done by tomorrow morning.;I'll finish it by tomorrow morning.|làm xong trước
+When is the deadline?|Hạn chót là khi nào?|the deadline|When's the deadline?;When is it due?|hạn chót
+The deadline is next Friday.|Hạn chót là thứ Sáu tuần sau.|The deadline is|It's due next Friday.;The deadline's next Friday.|hạn chót là
+Can we push the deadline back a week?|Chúng ta lùi hạn chót thêm một tuần được không?|push the deadline back|Can we move the deadline back a week?;Could we push the deadline back by a week?|lùi hạn chót
+We need more time to finish the testing.|Chúng ta cần thêm thời gian để hoàn thành thử nghiệm.|We need more time to|We need more time to finish testing.;We need a bit more time to finish the testing.|cần thêm thời gian để
+We're late because the tool came in late.|Chúng ta bị trễ vì khuôn về muộn.|because|We're behind because the tool arrived late.;The tool came in late, so we're late.|vì
+We're still waiting on customer approval.|Chúng tôi vẫn đang chờ khách hàng duyệt.|waiting on|We're still waiting for customer approval.;We're still waiting for the customer to approve it.|đang chờ
+As soon as I get the data, I'll let you know.|Ngay khi có dữ liệu, tôi sẽ báo bạn.|As soon as|I'll let you know as soon as I get the data.;Once I get the data, I'll let you know.|ngay khi
+I'll keep you posted.|Có gì mới tôi sẽ báo bạn ngay.|keep you posted|I'll keep you updated.;I'll keep you in the loop.|báo bạn khi có gì mới
+What's the status of the new housing?|Vỏ mới đang đến đâu rồi?|What's the status of|Where are we with the new housing?;How's the new housing coming along?|... đang đến đâu rồi
+Where are we with the prototype?|Mẫu thử đang đến bước nào rồi?|Where are we with|How's the prototype coming along?;What's the status of the prototype?|... đến bước nào rồi
+Everything is going according to plan.|Mọi thứ đang theo đúng kế hoạch.|according to plan|Everything's going according to plan.;So far everything is going to plan.|theo đúng kế hoạch
+We've run into a small problem.|Chúng tôi gặp một vấn đề nhỏ.|run into|We've hit a small problem.;We ran into a small issue.|gặp phải
+It's going to take longer than expected.|Việc này sẽ mất thời gian hơn dự kiến.|longer than expected|It'll take longer than expected.;This is going to take longer than we thought.|lâu hơn dự kiến
+My priority this week is the customer drawing.|Ưu tiên tuần này của tôi là bản vẽ cho khách hàng.|My priority this week is|The customer drawing is my top priority this week.;This week I'm focusing on the customer drawing.|ưu tiên tuần này của tôi là
+I have too much on my plate right now.|Hiện giờ tôi đang ôm quá nhiều việc.|too much on my plate|I've got too much on my plate right now.;I'm swamped right now.|ôm quá nhiều việc
+Can we do the urgent tasks first?|Mình làm các việc gấp trước được không?|first|Can we handle the urgent tasks first?;Could we do the urgent tasks first?|trước
+I'll follow up with the supplier today.|Hôm nay tôi sẽ liên hệ lại với nhà cung cấp.|follow up with|I'll check back with the supplier today.;I'll chase the supplier today.|liên hệ lại với
+I'll double-check and get back to you.|Tôi sẽ kiểm tra lại và phản hồi bạn.|get back to you|Let me double-check and get back to you.;I'll check again and get back to you.|phản hồi lại bạn
+The trial run is scheduled for Monday.|Chạy thử được lên lịch vào thứ Hai.|is scheduled for|The trial run is set for Monday.;We've scheduled the trial run for Monday.|được lên lịch vào
+We completed the first build yesterday.|Hôm qua chúng tôi đã hoàn thành đợt build đầu tiên.|the first build|We finished the first build yesterday.;The first build was done yesterday.|đợt build đầu tiên
+The next step is to make a prototype.|Bước tiếp theo là làm mẫu thử.|The next step is to|Our next step is to make a prototype.;Next, we'll make a prototype.|bước tiếp theo là
+Let me know if anything changes.|Có gì thay đổi thì báo tôi nhé.|Let me know if|Keep me posted if anything changes.;Tell me if anything changes.|báo tôi nếu
 @call|Gọi điện & họp online
-Hi, this is Luc from the product design team.|Xin chào, tôi là Lực ở nhóm thiết kế sản phẩm.|this is ... from
-May I speak to someone in purchasing, please?|Cho tôi nói chuyện với ai đó bên mua hàng được không?|May I speak to
-I'm calling about the order we placed last week.|Tôi gọi về đơn hàng chúng tôi đặt tuần trước.|I'm calling about
-Is this a good time to talk?|Bây giờ nói chuyện có tiện không?|a good time to talk
-Could you hold on a moment, please?|Bạn vui lòng chờ một chút được không?|hold on
-I'm afraid the manager is in a meeting. Can I take a message?|E là quản lý đang họp. Tôi nhắn lại giúp được không?|take a message
-Could you ask them to call me back?|Bạn nhờ họ gọi lại cho tôi được không?|call me back
-I'll call you back in ten minutes.|Mười phút nữa tôi gọi lại cho bạn.|
-Can you hear me okay?|Bạn nghe rõ tôi không?|Can you hear me
-You're breaking up. I can't hear you very well.|Tiếng của bạn bị ngắt quãng. Tôi nghe không rõ lắm.|You're breaking up
-I think you're on mute.|Hình như bạn đang tắt mic.|on mute
-Can you see my screen?|Bạn có thấy màn hình của tôi không?|
-Let me share my screen.|Để tôi chia sẻ màn hình.|share my screen
-Sorry, I was on mute.|Xin lỗi, nãy giờ tôi tắt mic.|
-Can everyone turn on their camera?|Mọi người bật camera lên được không?|turn on
-I'll send you the meeting link.|Tôi sẽ gửi bạn đường link cuộc họp.|
-Let me call you back. My connection is unstable.|Để tôi gọi lại. Mạng của tôi không ổn định.|
-Could you send me the file during the call?|Bạn gửi file cho tôi trong lúc gọi được không?|
-Sorry, I got disconnected.|Xin lỗi, tôi bị rớt mạng.|got disconnected
-What time works for you?|Mấy giờ thì tiện cho bạn?|works for you
-Does Tuesday afternoon work for you?|Chiều thứ Ba có tiện cho bạn không?|work for you
-Let me check my calendar.|Để tôi xem lịch đã.|check my calendar
-Could we move the call to tomorrow?|Mình dời cuộc gọi sang ngày mai được không?|move the call to
-Thanks for your time. Have a good day.|Cảm ơn bạn đã dành thời gian. Chúc một ngày tốt lành.|Thanks for your time
-What's the best way to reach you?|Cách nào liên lạc với bạn thuận tiện nhất?|the best way to reach you
+Hi, this is Luc from the product design team.|[gọi điện] Xin chào, tôi là Lực ở nhóm thiết kế sản phẩm.|this is Luc from|Hi, it's Luc from the product design team.;Hello, this is Luc from product design.|tôi là Lực ở
+May I speak to someone in purchasing, please?|[gọi điện cho nhà cung cấp] Cho tôi nói chuyện với ai đó bên mua hàng được không?|May I speak to|Could I speak to someone in purchasing, please?;Can I talk to someone in purchasing, please?|cho tôi nói chuyện với
+I'm calling about the order we placed last week.|Tôi gọi về đơn hàng chúng tôi đặt tuần trước.|I'm calling about|I'm calling about our order from last week.;I'm calling regarding the order we placed last week.|tôi gọi về việc
+Is this a good time to talk?|[gọi điện] Bây giờ nói chuyện có tiện không?|a good time to talk|Is now a good time to talk?;Do you have a minute to talk?|lúc tiện nói chuyện
+Could you hold on a moment, please?|[gọi điện] Bạn vui lòng chờ một chút được không?|hold on|Could you hold on a second, please?;One moment, please.|chờ máy
+Who's the right person to talk to about the tooling?|[gọi cho nhà cung cấp] Về khuôn thì tôi nên nói chuyện với ai?|the right person|Who should I talk to about the tooling?;Who's the best person to talk to about the tooling?|đúng người
+Could you ask them to call me back?|[nhắn qua người nghe máy] Bạn nhờ họ gọi lại cho tôi được không?|call me back|Could you have them call me back?;Can you ask them to call me back?|gọi lại cho tôi
+I'll call you back in ten minutes.|Mười phút nữa tôi gọi lại cho bạn.|call you back|I'll call you back in about ten minutes.;Let me call you back in ten minutes.|gọi lại cho bạn
+Can you hear me okay?|[họp online] Bạn nghe rõ tôi không?|Can you hear me|Can you hear me all right?;Can you hear me?|bạn nghe tôi
+You're breaking up. I can't hear you very well.|[họp online] Tiếng của bạn bị ngắt quãng. Tôi nghe không rõ lắm.|You're breaking up|You're breaking up. I can't hear you well.;Sorry, you're breaking up.|tiếng bị ngắt quãng
+I think you're on mute.|[họp online] Hình như bạn đang tắt mic.|on mute|I think you're muted.;You're on mute, I think.|đang tắt mic
+Can you see my screen?|[họp online] Bạn có thấy màn hình của tôi không?|see my screen|Can you see my screen okay?;Is my screen showing?|thấy màn hình của tôi
+Let me share my screen.|Để tôi chia sẻ màn hình.|share my screen|I'll share my screen.;Let me share my screen with you.|chia sẻ màn hình
+Sorry, I was on mute.|[họp online] Xin lỗi, nãy giờ tôi tắt mic.|I was on mute|Sorry, I was muted.;Sorry, I had myself on mute.|nãy giờ tôi tắt mic
+Can everyone turn on their camera?|Mọi người bật camera lên được không?|turn on|Could everyone turn their camera on?;Can everyone switch on their camera?|bật lên
+I'll send you the meeting link.|Tôi sẽ gửi bạn đường link cuộc họp.|the meeting link|I'll send you the link for the meeting.;Let me send you the meeting link.|đường link cuộc họp
+Let me call you back. My connection is unstable.|[họp online] Để tôi gọi lại. Mạng của tôi không ổn định.|My connection is unstable|Let me call you back. My connection is bad.;Let me call you back. My internet is unstable.|mạng của tôi không ổn định
+Could you drop the file in the chat?|[họp online] Bạn thả file vào khung chat được không?|drop the file in the chat|Can you drop the file in the chat?;Could you put the file in the chat?|thả file vào khung chat
+Sorry, I got disconnected.|[họp online] Xin lỗi, tôi bị rớt mạng.|got disconnected|Sorry, I got cut off.;Sorry, I dropped off the call.|bị rớt mạng
+What time works for you?|Mấy giờ thì tiện cho bạn?|works for you|What time is good for you?;When works for you?|tiện cho bạn
+Does Tuesday afternoon work for you?|Chiều thứ Ba có tiện cho bạn không?|work for you|Is Tuesday afternoon okay for you?;How about Tuesday afternoon?|tiện cho bạn
+Let me check my calendar.|Để tôi xem lịch đã.|check my calendar|Let me check my schedule.;I'll check my calendar.|xem lịch
+Could we move the call to tomorrow?|Mình dời cuộc gọi sang ngày mai được không?|move the call to|Can we move the call to tomorrow?;Could we push the call to tomorrow?|dời cuộc gọi sang
+Thanks for your time. Have a good day.|Cảm ơn bạn đã dành thời gian. Chúc một ngày tốt lành.|Thanks for your time|Thanks for your time. Have a nice day.;Thank you for your time. Have a good day.|cảm ơn bạn đã dành thời gian
+What's the best way to reach you?|Cách nào liên lạc với bạn thuận tiện nhất?|the best way to reach you|What's the best way to contact you?;How can I best reach you?|cách tốt nhất để liên lạc với bạn
 @problem|Sự cố & xử lý
-We have a problem with the samples from the factory.|Mẫu từ nhà máy đang có vấn đề.|We have a problem with
-The device keeps restarting.|Thiết bị cứ tự khởi động lại.|keeps restarting
-It keeps making a strange noise.|Nó cứ phát ra tiếng kêu lạ.|keeps making
-What seems to be the problem?|Có vẻ vấn đề là gì vậy?|What seems to be
-When did it start?|Việc này bắt đầu từ khi nào?|
-Has this happened before?|Chuyện này đã từng xảy ra chưa?|Has this happened before
-Let's find the root cause first.|Trước hết hãy tìm nguyên nhân gốc rễ.|root cause
-It might be caused by a loose cable.|Có thể là do dây cáp bị lỏng.|might be caused by
-I think the sensor is broken.|Tôi nghĩ cảm biến bị hỏng.|
-We need to replace the cover.|Chúng ta cần thay nắp.|We need to replace
-As a temporary fix, we can add a foam pad.|Để khắc phục tạm thời, chúng ta có thể thêm miếng mút.|As a temporary fix
-The permanent solution is to redesign the bracket.|Giải pháp lâu dài là thiết kế lại giá đỡ.|The permanent solution is to
-How long will it take to fix?|Sửa mất bao lâu?|How long will it take to
-We should be back on track by Friday.|Đến thứ Sáu chúng ta sẽ quay lại đúng tiến độ.|back on track
-We need to make sure it doesn't happen again.|Chúng ta cần đảm bảo việc này không tái diễn.|make sure it doesn't happen again
-I'll look into it right away.|Tôi sẽ xem xét ngay.|look into
-Let me take a look.|Để tôi xem thử.|take a look
-Who should I report this to?|Tôi nên báo cáo việc này cho ai?|report this to
-We had to scrap twenty parts.|Chúng tôi phải hủy hai mươi chi tiết.|scrap
-The problem has been solved.|Vấn đề đã được giải quyết.|has been solved
-Safety comes first. Please turn off the power.|An toàn là trên hết. Vui lòng tắt nguồn.|Safety comes first
+We have a problem with the samples from the factory.|Mẫu từ nhà máy đang có vấn đề.|We have a problem with|There's a problem with the samples from the factory.;We've got a problem with the factory samples.|có vấn đề với
+The device keeps restarting.|Thiết bị cứ tự khởi động lại.|keeps restarting|The device keeps rebooting.;The unit keeps restarting.|cứ tự khởi động lại
+It keeps making a strange noise.|Nó cứ phát ra tiếng kêu lạ.|keeps making|It keeps making a weird noise.;It keeps making a funny noise.|cứ phát ra
+What are you seeing on your side?|[khi bên kia báo lỗi] Bên bạn đang thấy hiện tượng gì?|What are you seeing|What's happening on your side?;What do you see on your end?|bạn đang thấy hiện tượng gì
+When did it start?|[hỏi về lỗi] Việc này bắt đầu từ khi nào?|When did it start|When did this start?;When did it first happen?|bắt đầu từ khi nào
+Has this happened before?|Chuyện này đã từng xảy ra chưa?|Has this happened before|Has this ever happened before?;Have we seen this before?|đã từng xảy ra chưa
+Let's find the root cause first.|Trước hết hãy tìm nguyên nhân gốc rễ.|root cause|First, let's find the root cause.;Let's find the root cause before anything else.|nguyên nhân gốc rễ
+It might be caused by a loose cable.|Có thể là do dây cáp bị lỏng.|might be caused by|It could be caused by a loose cable.;Maybe it's a loose cable.|có thể là do
+I think the sensor is broken.|Tôi nghĩ cảm biến bị hỏng.|is broken|I think the sensor's broken.;I think the sensor isn't working.|bị hỏng
+We need to replace the cover.|Chúng ta cần thay nắp.|We need to replace|We have to replace the cover.;The cover needs to be replaced.|chúng ta cần thay
+As a temporary fix, we can add a foam pad.|Để khắc phục tạm thời, chúng ta có thể thêm miếng mút.|As a temporary fix|As a quick fix, we can add a foam pad.;For now, we can add a foam pad as a quick fix.|để khắc phục tạm thời
+The permanent solution is to redesign the bracket.|Giải pháp lâu dài là thiết kế lại giá đỡ.|The permanent solution is to|The long-term fix is to redesign the bracket.;The real fix is to redesign the bracket.|giải pháp lâu dài là
+How long will it take to fix?|Sửa mất bao lâu?|How long will it take to|How long will the fix take?;How long will it take to fix it?|mất bao lâu để
+We should be back on track by Friday.|Đến thứ Sáu chúng ta sẽ quay lại đúng tiến độ.|back on track|We should be back on schedule by Friday.|quay lại đúng tiến độ
+We need to make sure it doesn't happen again.|Chúng ta cần đảm bảo việc này không tái diễn.|make sure it doesn't happen again|We have to make sure this doesn't happen again.;We need to make sure this never happens again.|đảm bảo không tái diễn
+I'll look into it right away.|Tôi sẽ xem xét ngay.|look into|I'll check it right away.;I'll look into it right now.|xem xét
+Let me take a look.|Để tôi xem thử.|take a look|Let me have a look.;Let me check it.|xem thử
+Who should I report this to?|Tôi nên báo cáo việc này cho ai?|report this to|Who do I report this to?;Who should I tell about this?|báo cáo việc này cho
+We had to scrap twenty parts.|Chúng tôi phải hủy hai mươi chi tiết.|scrap|We scrapped twenty parts.;We had to throw away twenty parts.|hủy bỏ
+The issue is fixed now.|[báo lại sau sự cố] Lỗi đó sửa xong rồi.|is fixed now|The issue has been fixed.;It's fixed now.|sửa xong rồi
+Please unplug the unit before you open it.|[ở lab] Rút điện thiết bị trước khi mở nhé.|unplug|Please unplug it before you open it.;Unplug the unit before opening it, please.|rút điện
 @design|Thiết kế vỏ & bản vẽ
-Could you send me the latest version of the drawing?|Bạn gửi tôi bản vẽ phiên bản mới nhất được không?|the latest version of
-I've updated the 3D model based on your comments.|Tôi đã cập nhật mô hình 3D theo góp ý của bạn.|based on your comments
-Please check the revision before you release it.|Vui lòng kiểm tra phiên bản sửa đổi trước khi phát hành.|before you release it
-This dimension is out of tolerance.|Kích thước này nằm ngoài dung sai.|out of tolerance
-The tolerance is too tight for injection molding.|Dung sai quá chặt đối với ép phun.|too tight
-We need to keep metal parts away from the antennas.|Chúng ta cần để các chi tiết kim loại tránh xa anten.|keep ... away from
-How much clearance do you need around the antenna?|Bạn cần bao nhiêu khoảng hở quanh anten?|How much clearance
-The board doesn't fit inside the housing.|Bo mạch không vừa bên trong vỏ.|doesn't fit
-There isn't enough space for the connector.|Không đủ chỗ cho đầu nối.|There isn't enough space for
-Can we move the Ethernet ports to the back?|Chúng ta dời các cổng Ethernet ra phía sau được không?|Can we move
-The top cover gets too hot during the test.|Nắp trên bị quá nóng trong lúc thử nghiệm.|gets too hot
-We need more vents to improve airflow.|Chúng ta cần thêm lỗ thông gió để cải thiện luồng khí.|improve airflow
-Let's add a heat sink under the main chip.|Hãy thêm tản nhiệt dưới chip chính.|Let's add
-A thermal pad will help transfer the heat to the cover.|Miếng đệm tản nhiệt sẽ giúp truyền nhiệt ra vỏ.|help transfer
-The surface temperature must stay below the limit.|Nhiệt độ bề mặt vỏ phải nằm dưới giới hạn.|must stay below
-The light pipe needs to line up with the LED.|Ống dẫn sáng cần thẳng hàng với đèn LED.|line up with
-The snap fits are too weak.|Các khớp gài quá yếu.|too weak
-We should use screws instead of snap fits here.|Chỗ này nên dùng vít thay vì khớp gài.|instead of
-The wall mount has to hold the device firmly.|Giá treo tường phải giữ thiết bị chắc chắn.|has to
-What material are we using for the housing?|Chúng ta dùng vật liệu gì cho vỏ?|What material
-We're using PC ABS because it's strong and easy to mold.|Chúng tôi dùng nhựa PC/ABS vì nó bền và dễ ép.|because it's
-The plastic must be flame retardant.|Nhựa phải có tính chống cháy.|must be
-Can we reduce the cost without changing the look?|Có thể giảm chi phí mà không đổi kiểu dáng không?|without changing
-This change will affect the PCB layout.|Thay đổi này sẽ ảnh hưởng đến layout bo mạch.|will affect
-I'll check the stack-up with the hardware team.|Tôi sẽ kiểm tra cách xếp tầng các chi tiết với nhóm phần cứng.|check ... with
-Let's do a tolerance analysis before we freeze the design.|Hãy làm phân tích chuỗi dung sai trước khi chốt thiết kế.|before we freeze the design
-Please send me the STEP file of the board.|Vui lòng gửi tôi file STEP của bo mạch.|
-Is the design easy to assemble?|Thiết kế này có dễ lắp ráp không?|easy to assemble
+Could you send me the latest drawing?|Bạn gửi tôi bản vẽ mới nhất được không?|the latest drawing|Can you send me the latest drawing?;Could you send me the latest version of the drawing?|bản vẽ mới nhất
+I've updated the 3D model based on your comments.|Tôi đã cập nhật mô hình 3D theo góp ý của bạn.|based on your comments||theo góp ý của bạn
+Please check the revision before you release it.|Vui lòng kiểm tra phiên bản sửa đổi trước khi phát hành.|before you release it||trước khi phát hành
+This dimension is out of tolerance.|Kích thước này nằm ngoài dung sai.|out of tolerance|This dimension is out of spec.|nằm ngoài dung sai
+The tolerance is too tight for injection molding.|Dung sai quá chặt đối với ép phun.|too tight||quá chặt
+We need to keep metal parts away from the antennas.|[nói với nhóm RF] Chúng ta cần để các chi tiết kim loại tránh xa anten.|keep metal parts away from||để chi tiết kim loại tránh xa
+How much clearance do you need around the antenna?|[hỏi nhóm RF] Bạn cần bao nhiêu khoảng hở quanh anten?|How much clearance||cần bao nhiêu khoảng hở
+The board doesn't fit inside the housing.|Bo mạch không vừa bên trong vỏ.|doesn't fit||không vừa
+There isn't enough space for the connector.|Không đủ chỗ cho đầu nối.|There isn't enough space for||không đủ chỗ cho
+Can we move the Ethernet ports to the back?|[hỏi nhóm phần cứng] Chúng ta dời các cổng Ethernet ra phía sau được không?|Can we move||mình dời ... được không
+The top cover gets too hot during the test.|Nắp trên bị quá nóng trong lúc thử nghiệm.|gets too hot||bị quá nóng
+We need more vents to improve airflow.|Chúng ta cần thêm lỗ thông gió để cải thiện luồng khí.|improve airflow||cải thiện luồng khí
+Let's add a heat sink on top of the main chip.|Hãy thêm tản nhiệt lên trên chip chính.|on top of||lên trên
+A thermal pad will help transfer the heat to the cover.|Miếng đệm tản nhiệt sẽ giúp truyền nhiệt ra vỏ.|help transfer||giúp truyền
+The surface temperature must stay below the limit.|Nhiệt độ bề mặt vỏ phải nằm dưới giới hạn.|must stay below||phải nằm dưới
+The light pipe needs to line up with the LED.|Ống dẫn sáng cần thẳng hàng với đèn LED.|line up with||thẳng hàng với
+The snap fits are too weak.|Các khớp gài quá yếu.|too weak||quá yếu
+We should use screws instead of snap fits here.|Chỗ này nên dùng vít thay vì khớp gài.|instead of||thay vì
+The wall mount has to hold the device firmly.|Giá treo tường phải giữ thiết bị chắc chắn.|has to||phải
+What material are we using for the housing?|Chúng ta dùng vật liệu gì cho vỏ?|What material||vật liệu gì
+We're using PC ABS because it's strong and easy to mold.|Chúng tôi dùng nhựa PC/ABS vì nó bền và dễ ép.|because it's||vì nó
+The plastic must be flame retardant.|Nhựa phải có tính chống cháy.|must be||phải có tính
+Can we reduce the cost without changing the look?|Có thể giảm chi phí mà không đổi kiểu dáng không?|without changing||mà không thay đổi
+This change will affect the PCB layout.|Thay đổi này sẽ ảnh hưởng đến layout bo mạch.|will affect||sẽ ảnh hưởng đến
+I'll check the height stack-up with the hardware team.|Tôi sẽ kiểm tra chồng chiều cao các chi tiết với nhóm phần cứng.|height stack-up||chồng chiều cao các chi tiết
+Let's do a tolerance analysis before we freeze the design.|Hãy làm phân tích chuỗi dung sai trước khi chốt thiết kế.|before we freeze the design||trước khi chốt thiết kế
+Please send me the STEP file of the board.|[nhờ nhóm phần cứng] Vui lòng gửi tôi file STEP của bo mạch.|the STEP file|Could you send me the STEP file of the board?|file STEP
+Is the design easy to assemble?|Thiết kế này có dễ lắp ráp không?|easy to assemble||dễ lắp ráp
 @mold|Khuôn ép nhựa & nhà máy
-When will the tooling be ready?|Khi nào khuôn xong?|When will ... be ready
-The tooling lead time is about six weeks.|Thời gian làm khuôn khoảng sáu tuần.|lead time
-We need to add more draft angle on this side.|Chúng ta cần tăng góc thoát khuôn ở mặt này.|draft angle
-The wall thickness is not uniform.|Độ dày thành không đồng đều.|not uniform
-Thick walls can cause sink marks.|Thành dày có thể gây vết lõm.|can cause
-There are sink marks on the top cover.|Có vết lõm trên nắp trên.|There are
-We found flash along the parting line.|Chúng tôi thấy ba via dọc đường phân khuôn.|along the parting line
-This is a short shot. The part isn't completely filled.|Đây là lỗi ép thiếu. Chi tiết không được điền đầy.|isn't completely filled
-Can you move the gate to a hidden area?|Bạn dời cổng phun sang chỗ khuất được không?|Can you move
-This undercut needs a slider.|Chỗ kẹt khuôn này cần con trượt.|needs a slider
-Please keep it steel safe so we can adjust it later.|Vui lòng để dư thép để sau này còn chỉnh được.|steel safe
-When can we get the T1 samples?|Khi nào chúng tôi nhận được mẫu T1?|When can we get
-Please send the samples with a measurement report.|Vui lòng gửi mẫu kèm báo cáo đo.|with a measurement report
-The texture doesn't match the approved sample.|Vân bề mặt không giống mẫu đã duyệt.|doesn't match
-The color is slightly different from the CMF spec.|Màu hơi khác so với thông số CMF.|slightly different from
-The part is warped after molding.|Chi tiết bị cong vênh sau khi ép.|warped
-Can you adjust the process instead of changing the tool?|Bạn chỉnh thông số ép thay vì sửa khuôn được không?|instead of
-How many cavities does the mold have?|Khuôn có bao nhiêu lòng khuôn?|How many
-What's the cycle time for this part?|Thời gian chu kỳ của chi tiết này là bao lâu?|cycle time
-We'd like to visit the factory during the trial run.|Chúng tôi muốn đến nhà máy trong đợt chạy thử.|during the trial run
-The screw bosses are cracking during assembly.|Các trụ bắt vít bị nứt khi lắp ráp.|during assembly
-Please reduce the screw torque and check again.|Vui lòng giảm lực siết vít và kiểm tra lại.|check again
-We need to update the work instructions for the line.|Chúng ta cần cập nhật hướng dẫn công việc cho dây chuyền.|work instructions
-Let's make sure the fix is in the next build.|Hãy đảm bảo bản sửa có trong đợt build tiếp theo.|make sure
-What's the yield on the assembly line?|Tỷ lệ đạt trên dây chuyền lắp ráp là bao nhiêu?|What's the yield
+When will the tooling be ready?|[hỏi nhà khuôn] Khi nào khuôn xong?|When will the tooling be ready|When will the tool be ready?|khi nào khuôn xong
+The tooling lead time is about six weeks.|Thời gian làm khuôn khoảng sáu tuần.|lead time||thời gian làm (khuôn)
+We need to add more draft angle on this side.|[nói với nhà khuôn] Chúng ta cần tăng góc thoát khuôn ở mặt này.|draft angle||góc thoát khuôn
+The wall thickness is not uniform.|Độ dày thành không đồng đều.|not uniform||không đồng đều
+Thick walls can cause sink marks.|Thành dày có thể gây vết lõm.|can cause||có thể gây
+There are sink marks on the top cover.|Có vết lõm trên nắp trên.|There are||có
+We found flash along the parting line.|Chúng tôi thấy ba via dọc đường phân khuôn.|along the parting line||dọc đường phân khuôn
+This is a short shot. The part isn't completely filled.|Đây là lỗi ép thiếu. Chi tiết không được điền đầy.|isn't completely filled||không được điền đầy
+Can you move the gate to a non-cosmetic area?|[nói với nhà khuôn] Bạn dời cổng phun sang vùng không cần thẩm mỹ được không?|non-cosmetic area||vùng không cần thẩm mỹ
+This undercut needs a slider.|[nói với nhà khuôn] Chỗ kẹt khuôn này cần con trượt.|needs a slider||cần con trượt
+Please keep it steel safe so we can adjust it later.|[nói với nhà khuôn] Vui lòng để dư thép để sau này còn chỉnh được.|steel safe||để dư thép
+When can we get the T1 samples?|Khi nào chúng tôi nhận được mẫu T1?|When can we get||khi nào nhận được
+Please send the samples with a measurement report.|Vui lòng gửi mẫu kèm báo cáo đo.|with a measurement report||kèm báo cáo đo
+The texture doesn't match the approved sample.|Vân bề mặt không giống mẫu đã duyệt.|doesn't match||không giống
+The color is slightly different from the CMF spec.|Màu hơi khác so với thông số CMF.|slightly different from||hơi khác so với
+The part warps after molding.|Chi tiết bị cong vênh sau khi ép.|warps||bị cong vênh
+Can you adjust the process instead of changing the tool?|[nói với nhà khuôn] Bạn chỉnh thông số ép thay vì sửa khuôn được không?|instead of||thay vì
+How many cavities does the mold have?|Khuôn có bao nhiêu lòng khuôn?|How many||bao nhiêu
+What's the cycle time for this part?|Thời gian chu kỳ của chi tiết này là bao lâu?|cycle time||thời gian chu kỳ
+We'd like to visit the factory during the trial run.|Chúng tôi muốn đến nhà máy trong đợt chạy thử.|during the trial run||trong đợt chạy thử
+The screw bosses are cracking during assembly.|Các trụ bắt vít bị nứt khi lắp ráp.|during assembly||khi lắp ráp
+Please reduce the screw torque and check again.|Vui lòng giảm lực siết vít và kiểm tra lại.|check again||kiểm tra lại
+We need to update the work instructions for the line.|Chúng ta cần cập nhật hướng dẫn công việc cho dây chuyền.|work instructions||hướng dẫn công việc
+Let's make sure the fix is in the next build.|Hãy đảm bảo bản sửa có trong đợt build tiếp theo.|make sure||đảm bảo
+What's the yield on the assembly line?|Tỷ lệ đạt trên dây chuyền lắp ráp là bao nhiêu?|What's the yield||tỷ lệ đạt là bao nhiêu
 @test|Thử nghiệm, chất lượng & chứng nhận
-Let's run a test to confirm the design.|Hãy chạy thử nghiệm để xác nhận thiết kế.|run a test
-The test results look good.|Kết quả thử nghiệm trông ổn.|
-The unit failed the drop test.|Thiết bị không đạt thử nghiệm rơi.|failed the
-The housing cracked at one corner.|Vỏ bị nứt ở một góc.|cracked at
-The snap fit came loose after the drop.|Khớp gài bị bung ra sau khi rơi.|came loose
-We'll add ribs to make the corner stronger.|Chúng tôi sẽ thêm gân để góc chắc hơn.|to make ... stronger
-We need to retest with the new samples.|Chúng ta cần thử lại với mẫu mới.|retest
-How many samples do you need for the test?|Bạn cần bao nhiêu mẫu cho thử nghiệm?|How many samples
-The thermal test passed at room temperature.|Thử nghiệm nhiệt đã đạt ở nhiệt độ phòng.|passed at
-We'll test it again at high temperature.|Chúng tôi sẽ thử lại ở nhiệt độ cao.|test it again
-The plastic needs a V zero flammability rating.|Nhựa cần đạt cấp chống cháy V-0.|flammability rating
-Is this material UL certified?|Vật liệu này có chứng nhận UL không?|certified
-When is the certification test scheduled?|Thử nghiệm chứng nhận được lên lịch khi nào?|is scheduled
-All the dimensions are within spec.|Tất cả kích thước đều đạt thông số.|within spec
-The defect rate is higher than last month.|Tỷ lệ lỗi cao hơn tháng trước.|higher than
-We found a cosmetic defect on the front cover.|Chúng tôi phát hiện lỗi ngoại quan trên mặt trước.|cosmetic defect
-Is this defect acceptable to the customer?|Lỗi này khách hàng có chấp nhận được không?|acceptable to
-Please put the failed units on hold.|Vui lòng tạm giữ các thiết bị lỗi.|on hold
-What's the root cause of the failure?|Nguyên nhân gốc của lỗi là gì?|root cause
-We need a containment plan for the parts in stock.|Chúng ta cần kế hoạch khoanh vùng cho các chi tiết tồn kho.|containment plan
-The fix has been verified.|Bản sửa đã được xác minh.|has been verified
-We passed DVT, so we can move to PVT.|Chúng ta đã qua DVT, nên có thể chuyển sang PVT.|move to
-Let's freeze the design after this build.|Hãy chốt thiết kế sau đợt build này.|freeze the design
-Please share the test report with the team.|Vui lòng chia sẻ báo cáo thử nghiệm với cả nhóm.|share ... with
+Let's run a test to confirm the design.|Hãy chạy thử nghiệm để xác nhận thiết kế.|run a test||chạy thử nghiệm
+The test results look good.|Kết quả thử nghiệm trông ổn.|look good|The results look good.;The test results look fine.|trông ổn
+The unit failed the drop test.|Thiết bị không đạt thử nghiệm rơi.|failed the|The unit didn't pass the drop test.|không đạt (bài thử)
+The housing cracked at one corner.|Vỏ bị nứt ở một góc.|cracked at||bị nứt ở
+The snap fit came loose after the drop.|Khớp gài bị bung ra sau khi rơi.|came loose||bị bung ra
+We'll add ribs to make the corner stronger.|Chúng tôi sẽ thêm gân để góc chắc hơn.|make the corner stronger||làm góc chắc hơn
+We need to retest with the new samples.|Chúng ta cần thử lại với mẫu mới.|retest||thử lại
+How many samples do you need for the test?|[hỏi phòng lab] Bạn cần bao nhiêu mẫu cho thử nghiệm?|How many samples||bao nhiêu mẫu
+The thermal test passed at room temperature.|Thử nghiệm nhiệt đã đạt ở nhiệt độ phòng.|passed at||đạt ở
+We'll test it again at high temperature.|Chúng tôi sẽ thử lại ở nhiệt độ cao.|test it again||thử lại
+The plastic needs a V zero flammability rating.|Nhựa cần đạt cấp chống cháy V-0.|flammability rating||cấp chống cháy
+Does this material have a UL yellow card?|[hỏi nhà cung cấp nhựa] Vật liệu này có thẻ vàng UL không?|UL yellow card||thẻ vàng UL
+When is the certification test scheduled?|Thử nghiệm chứng nhận được lên lịch khi nào?|scheduled||được lên lịch
+All the dimensions are within spec.|Tất cả kích thước đều đạt thông số.|within spec||đạt thông số
+The defect rate is higher than last month.|Tỷ lệ lỗi cao hơn tháng trước.|higher than||cao hơn
+We found a cosmetic defect on the front cover.|Chúng tôi phát hiện lỗi ngoại quan trên mặt trước.|cosmetic defect||lỗi ngoại quan
+Is this defect acceptable to the customer?|Lỗi này khách hàng có chấp nhận được không?|acceptable to||chấp nhận được (với)
+Please put the failed units on hold.|Vui lòng tạm giữ các thiết bị lỗi.|on hold||tạm giữ
+What's the root cause of the failure?|Nguyên nhân gốc của lỗi là gì?|root cause||nguyên nhân gốc
+We need a containment plan for the parts in stock.|Chúng ta cần kế hoạch khoanh vùng cho các chi tiết tồn kho.|containment plan||kế hoạch khoanh vùng
+The fix has been verified.|Bản sửa đã được xác minh.|has been verified||đã được xác minh
+We passed DVT, so we can move to PVT.|Chúng ta đã qua DVT, nên có thể chuyển sang PVT.|move to||chuyển sang
+Let's freeze the design after this build.|Hãy chốt thiết kế sau đợt build này.|freeze the design||chốt thiết kế
+Please share the test report with the team.|Vui lòng chia sẻ báo cáo thử nghiệm với cả nhóm.|share the test report with||chia sẻ báo cáo thử nghiệm với
 @help|Nhờ vả & giúp đỡ
-Could you do me a favor?|Bạn giúp tôi một việc được không?|do me a favor
-Would you mind checking this drawing for me?|Phiền bạn kiểm tra giúp tôi bản vẽ này được không?|Would you mind
-Do you have a minute?|Bạn có rảnh một phút không?|Do you have a minute
-Can I ask you something?|Tôi hỏi bạn chút được không?|
-I need your help with this calculation.|Tôi cần bạn giúp phép tính này.|I need your help with
-Could you help me with the report?|Bạn giúp tôi phần báo cáo được không?|help me with
-Let me know if you need any help.|Nếu cần giúp gì thì báo tôi nhé.|
-Would you like me to check it for you?|Bạn có muốn tôi kiểm tra giúp không?|Would you like me to
-I'd be happy to help.|Tôi rất sẵn lòng giúp.|
-Sure, no problem.|Được, không vấn đề gì.|
-Sorry, I'm a bit busy right now. Can I help you after lunch?|Xin lỗi, giờ tôi hơi bận. Sau giờ trưa tôi giúp bạn được không?|
-I'm afraid I can't help with that.|Tôi e là tôi không giúp được việc đó.|I'm afraid I can't
-Who should I ask about this?|Việc này tôi nên hỏi ai?|Who should I ask
-Could you show me how to use this software?|Bạn chỉ tôi cách dùng phần mềm này được không?|show me how to
-Is it okay if I leave early today?|Hôm nay tôi về sớm được không?|Is it okay if
-Could I borrow your laptop for a moment?|Tôi mượn laptop của bạn một lát được không?|borrow
-Can you give me a hand with this box?|Bạn phụ tôi khiêng cái hộp này được không?|give me a hand
-Thanks, I owe you one.|Cảm ơn, tôi nợ bạn một lần.|I owe you one
-Let me handle it.|Để tôi lo việc đó.|
-Don't worry, I've got it.|Đừng lo, tôi làm được.|
-@email|Email & tin nhắn
-I'm writing to follow up on my last email.|Tôi viết thư để hỏi lại về email trước.|follow up on
-Please find the drawing attached.|Bản vẽ được gửi kèm theo đây.|Please find ... attached
-I've attached the test report for your review.|Tôi đã đính kèm báo cáo thử nghiệm để bạn xem xét.|for your review
-Could you confirm the delivery date?|Bạn xác nhận ngày giao hàng giúp được không?|confirm
-Please let me know if you have any questions.|Có câu hỏi gì xin cứ cho tôi biết.|
-I look forward to hearing from you.|Mong nhận được phản hồi của bạn.|look forward to
-Sorry for the late reply.|Xin lỗi vì trả lời muộn.|
-Thank you for your quick response.|Cảm ơn bạn đã phản hồi nhanh.|
-As discussed in the meeting, we will change the material.|Như đã trao đổi trong cuộc họp, chúng tôi sẽ đổi vật liệu.|As discussed
-I'd like to remind you that the deadline is tomorrow.|Tôi muốn nhắc bạn rằng hạn chót là ngày mai.|I'd like to remind you
-I've copied my manager on this email.|Tôi đã cc quản lý của tôi trong email này.|copied
-Could you reply by the end of the day?|Bạn trả lời trước cuối ngày được không?|by the end of the day
-Please see my comments below.|Vui lòng xem góp ý của tôi bên dưới.|
-I'm forwarding this to the right person.|Tôi chuyển tiếp việc này cho đúng người phụ trách.|forwarding
-Did you get my email?|Bạn nhận được email của tôi chưa?|
-I haven't received the file yet.|Tôi vẫn chưa nhận được file.|haven't received
-Could you resend it?|Bạn gửi lại được không?|
-I'll send it to you right away.|Tôi sẽ gửi cho bạn ngay.|right away
-Thanks in advance for your help.|Cảm ơn trước sự giúp đỡ của bạn.|Thanks in advance
-I'm out of the office until Monday.|Tôi không ở văn phòng đến thứ Hai.|out of the office
+Could you do me a favor?|Bạn giúp tôi một việc được không?|do me a favor|Can you do me a favor?;Could you do me a quick favor?|giúp tôi một việc
+Would you mind checking this drawing for me?|Phiền bạn kiểm tra giúp tôi bản vẽ này được không?|Would you mind|Could you check this drawing for me?;Do you mind checking this drawing for me?|phiền bạn ... được không
+Do you have a minute?|Bạn có rảnh một phút không?|Do you have a minute|Have you got a minute?;Got a minute?|có rảnh một phút
+Can I ask you something?|Tôi hỏi bạn chút được không?|ask you something|Can I ask you a question?;Could I ask you something?|hỏi bạn chút
+I need your help with this calculation.|Tôi cần bạn giúp phép tính này.|I need your help with|Could you help me with this calculation?;I need some help with this calculation.|tôi cần bạn giúp
+Could you help me with the report?|Bạn giúp tôi phần báo cáo được không?|help me with|Can you help me with the report?;Could you give me a hand with the report?|giúp tôi
+Let me know if you need any help.|Nếu cần giúp gì thì báo tôi nhé.|if you need any help|Let me know if you need anything.;Just let me know if you need help.|nếu cần giúp gì
+Would you like me to check it for you?|Bạn có muốn tôi kiểm tra giúp không?|Would you like me to|Do you want me to check it for you?;Shall I check it for you?|bạn có muốn tôi
+I'd be happy to help.|Tôi rất sẵn lòng giúp.|happy to help|I'm happy to help.;Happy to help.|sẵn lòng giúp
+Sure, no problem.|Được, không vấn đề gì.|no problem|Sure, no worries.;Of course, no problem.|không vấn đề gì
+Sorry, I'm a bit busy right now. Can I help you after lunch?|Xin lỗi, giờ tôi hơi bận. Sau giờ trưa tôi giúp bạn được không?|a bit busy right now|Sorry, I'm a little busy right now. Can I help you after lunch?;Sorry, I'm tied up right now. Can I help after lunch?|giờ hơi bận
+I'm afraid I can't help with that.|Tôi e là tôi không giúp được việc đó.|I'm afraid I can't|Sorry, I can't help with that.;I'm afraid that's not something I can help with.|tôi e là không thể
+Who should I ask about this?|Việc này tôi nên hỏi ai?|Who should I ask|Who should I talk to about this?;Who do I ask about this?|tôi nên hỏi ai
+Could you show me how to use this software?|Bạn chỉ tôi cách dùng phần mềm này được không?|show me how to|Can you show me how to use this software?;Could you show me how this software works?|chỉ tôi cách
+Is it okay if I leave early today?|[xin phép quản lý] Hôm nay tôi về sớm được không?|Is it okay if|Is it all right if I leave early today?;Would it be okay if I left early today?|... được không
+Could I borrow your caliper for a minute?|Cho tôi mượn thước cặp một chút được không?|borrow|Can I borrow your caliper for a minute?;Mind if I borrow your caliper for a minute?|mượn
+Can you give me a hand with the drop tester?|[ở lab] Bạn phụ tôi với máy test rơi được không?|give me a hand|Could you give me a hand with the drop tester?;Can you help me with the drop tester?|phụ tôi một tay
+Thanks, I owe you one.|Cảm ơn, tôi nợ bạn một lần.|I owe you one|Thanks, I owe you.;Thanks a lot, I owe you one.|tôi nợ bạn một lần
+Let me handle it.|Để tôi lo việc đó.|handle it|I'll handle it.;Leave it to me.|lo việc đó
+Don't worry, I've got it.|Đừng lo, để tôi lo.|I've got it|Don't worry, I've got this.;No worries, I've got it.|để tôi lo
+@email|Nói về email & tài liệu
+I'm just following up on my email from Monday.|[nhắc đồng nghiệp] Tôi hỏi lại về email hôm thứ Hai.|following up on|I'm just checking in on my email from Monday.|hỏi lại về
+I just sent you the drawing.|Tôi vừa gửi bạn bản vẽ.|I just sent you|I've just sent you the drawing.;I just emailed you the drawing.|tôi vừa gửi bạn
+I've attached the test report for your review.|Tôi đã đính kèm báo cáo thử nghiệm để bạn xem xét.|for your review||để bạn xem xét
+Could you confirm the delivery date?|Bạn xác nhận ngày giao hàng giúp được không?|confirm|Can you confirm the delivery date?|xác nhận
+Please let me know if you have any questions.|Có câu hỏi gì xin cứ cho tôi biết.|if you have any questions||nếu có câu hỏi gì
+Let me know what you think.|Bạn xem rồi cho tôi ý kiến nhé.|Let me know what you think|Let me know your thoughts.;Tell me what you think.|cho tôi ý kiến nhé
+Sorry for the late reply.|Xin lỗi vì trả lời muộn.|the late reply|Sorry I'm late getting back to you.;Sorry for the slow reply.|trả lời muộn
+Thank you for your quick response.|Cảm ơn bạn đã phản hồi nhanh.|your quick response|Thanks for the quick reply.;Thanks for getting back to me so quickly.|phản hồi nhanh
+As discussed in the meeting, we will change the material.|Như đã trao đổi trong cuộc họp, chúng tôi sẽ đổi vật liệu.|As discussed||như đã trao đổi
+Just a reminder, the deadline is tomorrow.|Nhắc nhẹ, mai là hạn chót nhé.|Just a reminder|Just a quick reminder, the deadline is tomorrow.;Quick reminder, the deadline is tomorrow.|nhắc nhẹ
+I've cc'd my manager.|Tôi đã cc quản lý của tôi.|cc'd|I've copied my manager.;I cc'd my manager.|đã cc
+Could you reply by the end of the day?|Bạn trả lời trước cuối ngày được không?|by the end of the day||trước cuối ngày
+Please see my comments below.|Vui lòng xem góp ý của tôi bên dưới.|my comments below||góp ý của tôi bên dưới
+I'm forwarding this to the right person.|Tôi chuyển tiếp việc này cho đúng người phụ trách.|forwarding||chuyển tiếp
+Did you get my email?|Bạn nhận được email của tôi chưa?|get my email|Did you get my email yet?;Have you seen my email?|nhận được email
+I haven't received the file yet.|Tôi vẫn chưa nhận được file.|haven't received||chưa nhận được
+Could you resend it?|[không thấy file] Bạn gửi lại được không?|resend it|Could you send it again?;Can you resend it?|gửi lại
+I'll send it to you right away.|Tôi sẽ gửi cho bạn ngay.|right away||ngay
+Thanks for looking into this.|Cảm ơn bạn đã xem giúp việc này.|looking into|Thanks for checking on this.;Thanks for taking a look at this.|xem giúp
+I'm out of the office until Monday.|Tôi nghỉ, thứ Hai mới vào văn phòng.|out of the office||không ở văn phòng
 @present|Thuyết trình
-Today I'm going to talk about our new design.|Hôm nay tôi sẽ trình bày về thiết kế mới của chúng tôi.|I'm going to talk about
-My presentation is divided into three parts.|Bài trình bày của tôi chia thành ba phần.|divided into
-First, I'll give you some background.|Đầu tiên, tôi sẽ nói qua về bối cảnh.|give you some background
-Let's take a look at this chart.|Hãy cùng xem biểu đồ này.|take a look at
-As you can see, the cost went down by ten percent.|Như các bạn thấy, chi phí đã giảm mười phần trăm.|As you can see
-This slide shows the test results.|Slide này cho thấy kết quả thử nghiệm.|This slide shows
-The key point here is reliability.|Điểm mấu chốt ở đây là độ tin cậy.|The key point here is
-Let me explain why this matters.|Để tôi giải thích vì sao điều này quan trọng.|why this matters
-Compared to the old design, it's thirty percent lighter.|So với thiết kế cũ, nó nhẹ hơn ba mươi phần trăm.|Compared to
-On the other hand, the cost is slightly higher.|Mặt khác, chi phí hơi cao hơn.|On the other hand
-Moving on to the next slide.|Chuyển sang slide tiếp theo.|Moving on to
-Let me go back to the previous slide.|Để tôi quay lại slide trước.|go back to
-I'll come back to that later.|Tôi sẽ quay lại điểm đó sau.|come back to
-That's a good question.|Câu hỏi hay đấy.|
-I don't have that information right now, but I'll find out.|Hiện tôi chưa có thông tin đó, nhưng tôi sẽ tìm hiểu.|I'll find out
-Let me summarize the main points.|Để tôi tóm tắt các ý chính.|summarize
-In conclusion, the new design is ready for testing.|Kết luận lại, thiết kế mới đã sẵn sàng để thử nghiệm.|In conclusion
-Thank you for your attention.|Cảm ơn mọi người đã lắng nghe.|
-Are there any questions?|Có ai có câu hỏi không?|
-Feel free to interrupt me if you have questions.|Có câu hỏi gì cứ ngắt lời tôi nhé.|Feel free to
+Today I'm going to talk about our new design.|Hôm nay tôi sẽ trình bày về thiết kế mới của chúng tôi.|I'm going to talk about||tôi sẽ trình bày về
+I'll cover three things today.|[mở đầu thuyết trình] Hôm nay tôi sẽ nói ba nội dung.|I'll cover|Today I'll cover three things.|tôi sẽ nói
+First, I'll give you some background.|Đầu tiên, tôi sẽ nói qua về bối cảnh.|give you some background||nói qua về bối cảnh
+Let's take a look at this chart.|Hãy cùng xem biểu đồ này.|take a look at||cùng xem
+As you can see, the cost went down by ten percent.|Như các bạn thấy, chi phí đã giảm mười phần trăm.|As you can see||như các bạn thấy
+This slide shows the test results.|Slide này cho thấy kết quả thử nghiệm.|This slide shows||slide này cho thấy
+The key point here is reliability.|Điểm mấu chốt ở đây là độ tin cậy.|The key point here is||điểm mấu chốt ở đây là
+Let me explain why this matters.|Để tôi giải thích vì sao điều này quan trọng.|why this matters||vì sao điều này quan trọng
+Compared to the old design, it's thirty percent lighter.|So với thiết kế cũ, nó nhẹ hơn ba mươi phần trăm.|Compared to||so với
+On the other hand, the cost is slightly higher.|Mặt khác, chi phí hơi cao hơn.|On the other hand||mặt khác
+Moving on to the next slide.|Chuyển sang slide tiếp theo.|Moving on to||chuyển sang
+Let me go back to the previous slide.|Để tôi quay lại slide trước.|go back to||quay lại
+I'll come back to that later.|Tôi sẽ quay lại điểm đó sau.|come back to||quay lại (điểm đó)
+That's a good question.|[khi được hỏi lúc thuyết trình] Câu hỏi hay đấy.|a good question||câu hỏi hay
+I don't have that information right now, but I'll find out.|Hiện tôi chưa có thông tin đó, nhưng tôi sẽ tìm hiểu.|I'll find out||tôi sẽ tìm hiểu
+Let me summarize the main points.|Để tôi tóm tắt các ý chính.|summarize||tóm tắt
+In conclusion, the new design is ready for testing.|Kết luận lại, thiết kế mới đã sẵn sàng để thử nghiệm.|In conclusion||kết luận lại
+Thank you for your attention.|[kết thúc thuyết trình] Cảm ơn mọi người đã lắng nghe.|your attention||sự lắng nghe (của mọi người)
+Are there any questions?|[cuối buổi thuyết trình] Có ai có câu hỏi không?|any questions||câu hỏi nào
+Feel free to interrupt me if you have questions.|Có câu hỏi gì cứ ngắt lời tôi nhé.|Feel free to||cứ tự nhiên
 @supplier|Khách hàng & nhà cung cấp
-Could you send us a quotation for these parts?|Bạn gửi chúng tôi báo giá cho các chi tiết này được không?|quotation
-What's the lead time for this order?|Thời gian giao hàng cho đơn này là bao lâu?|lead time
-What's your minimum order quantity?|Số lượng đặt hàng tối thiểu của bạn là bao nhiêu?|minimum order quantity
-Can you give us a better price?|Bạn giảm giá thêm cho chúng tôi được không?|a better price
-The price is a bit higher than we expected.|Giá hơi cao hơn chúng tôi dự kiến.|higher than we expected
-If we order more, can you offer a discount?|Nếu đặt nhiều hơn, bạn có giảm giá không?|offer a discount
-When can you deliver?|Khi nào bạn giao được?|
-We need the parts by next Friday at the latest.|Chúng tôi cần linh kiện muộn nhất là thứ Sáu tuần sau.|at the latest
-The parts arrived damaged.|Linh kiện đến nơi bị hư hỏng.|arrived damaged
-Some of the parts don't meet our specifications.|Một số chi tiết không đạt thông số kỹ thuật của chúng tôi.|meet our specifications
-Please send us a corrective action report.|Vui lòng gửi chúng tôi báo cáo hành động khắc phục.|corrective action
-Can we visit your factory next month?|Tháng sau chúng tôi đến thăm nhà máy của bạn được không?|
-We'd like to place an order.|Chúng tôi muốn đặt hàng.|place an order
-Could you confirm that you received our order?|Bạn xác nhận đã nhận được đơn hàng của chúng tôi được không?|confirm that
-The customer wants to change the design.|Khách hàng muốn thay đổi thiết kế.|
-We can't accept this change without approval.|Chúng tôi không thể chấp nhận thay đổi này khi chưa được phê duyệt.|without approval
-Let's keep in touch.|Giữ liên lạc nhé.|keep in touch
-We look forward to working with you.|Chúng tôi mong được hợp tác với bạn.|working with you
-Please send us samples before mass production.|Vui lòng gửi mẫu trước khi sản xuất hàng loạt.|before mass production
-We need a material certificate for each batch.|Chúng tôi cần chứng chỉ vật liệu cho mỗi lô.|certificate
+Could you send us a quote for these parts?|Bạn gửi báo giá cho các chi tiết này được không?|a quote|Can you send us a quote for these parts?|báo giá
+What's the lead time for this order?|Thời gian giao hàng cho đơn này là bao lâu?|lead time||thời gian giao hàng
+What's your minimum order quantity?|Số lượng đặt hàng tối thiểu của bạn là bao nhiêu?|minimum order quantity|What's your MOQ?|số lượng đặt hàng tối thiểu
+Can you give us a better price?|[đàm phán với nhà cung cấp] Bạn giảm giá thêm cho chúng tôi được không?|a better price|Could you give us a better price?|giá tốt hơn
+The price is a bit higher than we expected.|Giá hơi cao hơn chúng tôi dự kiến.|higher than we expected||cao hơn chúng tôi dự kiến
+If we order more, can you offer a discount?|Nếu đặt nhiều hơn, bạn có giảm giá không?|offer a discount||giảm giá
+When can you deliver?|[hỏi nhà cung cấp] Khi nào bạn giao được?|When can you deliver|When can you ship it?|khi nào giao được
+We need the parts by next Friday at the latest.|Chúng tôi cần linh kiện muộn nhất là thứ Sáu tuần sau.|at the latest||muộn nhất là
+The parts arrived damaged.|Linh kiện đến nơi bị hư hỏng.|arrived damaged||đến nơi bị hư hỏng
+Some of the parts are out of spec.|Một số chi tiết không đạt thông số.|out of spec||không đạt thông số
+Please send us an 8D report by Friday.|Vui lòng gửi báo cáo 8D trước thứ Sáu.|8D report||báo cáo 8D
+Can we visit your factory next month?|Tháng sau chúng tôi đến thăm nhà máy của bạn được không?|visit your factory||đến thăm nhà máy của bạn
+We'd like to place an order.|Chúng tôi muốn đặt hàng.|place an order||đặt hàng
+Could you confirm that you received our order?|Bạn xác nhận đã nhận được đơn hàng của chúng tôi được không?|confirm that||xác nhận rằng
+The customer wants to change the design.|[báo nhà cung cấp] Khách hàng muốn thay đổi thiết kế.|wants to change||muốn thay đổi
+Please don't make any changes without our approval.|[nói với nhà cung cấp] Vui lòng không thay đổi gì khi chưa được chúng tôi duyệt.|without our approval||khi chưa được chúng tôi duyệt
+Let's keep in touch.|Giữ liên lạc nhé.|keep in touch||giữ liên lạc
+We look forward to working with you.|Chúng tôi mong được hợp tác với bạn.|working with you||hợp tác với bạn
+Please send us samples before mass production.|Vui lòng gửi mẫu trước khi sản xuất hàng loạt.|before mass production||trước khi sản xuất hàng loạt
+We need a material certificate for each batch.|Chúng tôi cần chứng chỉ vật liệu cho mỗi lô.|certificate||chứng chỉ
+@numbers|Số liệu, kích thước & dung sai
+The wall is two point five millimeters thick.|Thành dày hai phẩy năm mi-li-mét.|millimeters thick|The wall thickness is two point five millimeters.|dày ... mi-li-mét
+The tolerance is plus or minus zero point one.|Dung sai là cộng trừ không phẩy một.|plus or minus|The tolerance is plus or minus point one.|cộng trừ
+It's about three millimeters from the edge.|Chỗ đó cách mép khoảng ba mi-li-mét.|from the edge|It's around three millimeters from the edge.|cách mép
+We're about two millimeters short on height.|Chiều cao mình đang thiếu khoảng hai mi-li-mét.|short on height|We're short on height by about two millimeters.|thiếu (về) chiều cao
+The gap should be no more than zero point three.|Khe hở không được quá không phẩy ba.|no more than|The gap shouldn't be more than zero point three.|không quá
+The part weighs about four hundred grams.|Chi tiết nặng khoảng bốn trăm gam.|weighs about|The part is about four hundred grams.|nặng khoảng
+The surface hit sixty-eight degrees in the thermal test.|Bề mặt lên tới sáu mươi tám độ trong bài test nhiệt.|hit sixty-eight degrees|The surface reached sixty-eight degrees in the thermal test.|lên tới sáu mươi tám độ
+Two out of five units failed the drop test.|Hai trên năm mẫu không qua test rơi.|out of|Two of the five units failed the drop test.|... trên ...
+@build|Build mẫu EVT, DVT, PVT
+How many units are we building for EVT?|Đợt EVT mình build bao nhiêu mẫu?|How many units|How many units are we doing for EVT?|bao nhiêu mẫu
+The DVT build is planned for the second week of March.|Đợt build DVT dự kiến vào tuần thứ hai của tháng Ba.|is planned for|The DVT build is scheduled for the second week of March.|dự kiến vào
+Can we get the golden sample signed off this week?|Tuần này mình chốt được mẫu chuẩn không?|signed off||được duyệt chốt
+We need first article inspection data for all the plastic parts.|Mình cần dữ liệu kiểm tra mẫu đầu cho tất cả chi tiết nhựa.|first article inspection|We need FAI data for all the plastic parts.|kiểm tra mẫu đầu
+The Cpk on this dimension is too low.|Cpk của kích thước này thấp quá.|too low||thấp quá
+These parts were reworked by hand, so they're not representative.|Mấy chi tiết này sửa tay nên không đại diện cho hàng thật.|not representative||không đại diện (cho hàng thật)
+@crossteam|Phối hợp RF, phần cứng, ID
+Can you freeze the board outline by Friday?|Bạn chốt biên dạng bo trước thứ Sáu được không?|freeze|Could you freeze the board outline by Friday?|chốt (cố định)
+If we move this connector, the cable won't reach.|Nếu dời cổng kết nối này thì cáp sẽ không với tới.|won't reach||không với tới
+What's the max component height under the cover?|Chiều cao linh kiện tối đa dưới nắp là bao nhiêu?|max component height|What's the maximum component height under the cover?|chiều cao linh kiện tối đa
+This change won't affect the antenna, right?|[hỏi nhóm RF] Thay đổi này không ảnh hưởng anten, đúng không?|won't affect|This change doesn't affect the antenna, right?|không ảnh hưởng
+I need your sign-off on the CMF before we kick off tooling.|[nói với nhóm ID] Tôi cần anh chị duyệt CMF trước khi mình bắt đầu làm khuôn.|kick off tooling||bắt đầu làm khuôn
+Let's sync with the hardware team before we lock the layout.|Mình trao đổi với nhóm phần cứng trước khi chốt layout nhé.|sync with||trao đổi với
+@pushback|Từ chối khéo & đàm phán tiến độ
+I see the urgency, but that date isn't realistic.|Tôi hiểu là gấp, nhưng ngày đó không thực tế.|isn't realistic|I understand it's urgent, but that date isn't realistic.|không thực tế
+We can hit that date, but we'd have to skip the second drop test.|Mình kịp ngày đó được, nhưng phải bỏ lần test rơi thứ hai.|hit that date||kịp ngày đó
+If we skip this test, we might find the problem at PVT.|Nếu bỏ bài test này, có thể đến PVT mới phát hiện lỗi.|might find||có thể (sẽ) phát hiện
+What's driving that deadline?|Hạn chót đó xuất phát từ đâu vậy?|driving|What's behind that deadline?|thúc đẩy, khiến phải gấp
+Let me check with my manager before I commit to that.|Để tôi hỏi quản lý trước khi nhận việc đó nhé.|commit to||nhận (cam kết) việc đó
+That's outside my area, but I'll find the right person.|Việc đó ngoài mảng của tôi, nhưng tôi sẽ tìm đúng người.|outside my area||ngoài mảng của tôi
+@review|Trình bày & bảo vệ thiết kế
+Let me walk you through the main changes since the last review.|Để tôi trình bày nhanh các thay đổi chính từ buổi review trước.|walk you through||trình bày lần lượt
+We chose this option because it's cheaper to tool.|Bọn tôi chọn phương án này vì làm khuôn rẻ hơn.|cheaper to tool|We went with this option because it's cheaper to tool.|làm khuôn rẻ hơn
+The trade-off is a slightly thicker product.|Bù lại thì sản phẩm dày hơn một chút.|The trade-off is||bù lại là / đánh đổi là
+There are two open issues, and both have an owner.|Còn hai vấn đề mở, và cả hai đã có người phụ trách.|open issues||vấn đề còn mở
+I don't have the numbers on hand. Can I send them after the meeting?|Tôi không có sẵn số liệu. Họp xong tôi gửi được không?|on hand||có sẵn
+We'll close this out before DVT.|Bọn tôi sẽ xử lý dứt điểm việc này trước DVT.|close this out||xử lý dứt điểm việc này

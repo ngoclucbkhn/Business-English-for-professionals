@@ -32,11 +32,11 @@
     "lines": [
       {"s": "a", "en": "Okay, I've had a look at your latest enclosure model. My main concern is the metal bracket near antenna two.", "vi": "Ok, anh xem model vỏ mới nhất của em rồi. Lo ngại chính của anh là cái bracket kim loại gần anten số hai."},
       {"s": "b", "en": "I see. How much clearance do you need from the antenna?", "vi": "Em hiểu. Anh cần khoảng hở bao nhiêu so với anten?"},
-      {"s": "a", "en": "Ideally at least fifteen millimeters from any metal. Right now the bracket is only about six mil away, and efficiency drops a lot in simulation.", "vi": "Lý tưởng là ít nhất mười lăm mi-li-mét so với bất kỳ chi tiết kim loại nào. Hiện bracket chỉ cách khoảng sáu mi-li-mét, và mô phỏng cho thấy hiệu suất giảm nhiều."},
+      {"s": "a", "en": "Ideally at least fifteen millimeters from any metal. Right now the bracket is only about six millimeters away, and efficiency drops a lot in simulation.", "vi": "Lý tưởng là ít nhất mười lăm mi-li-mét so với bất kỳ chi tiết kim loại nào. Hiện bracket chỉ cách khoảng sáu mi-li-mét, và mô phỏng cho thấy hiệu suất giảm nhiều."},
       {"s": "b", "en": "Understood. Can I move the bracket toward the center of the board?", "vi": "Em hiểu rồi. Em dời bracket vào phía giữa bo mạch được không?"},
       {"s": "a", "en": "That would help. Also, the screw boss next to the antenna. Is that a metal insert?", "vi": "Như vậy sẽ tốt hơn. Còn cái trụ bắt vít cạnh anten nữa. Đó là insert kim loại à?"},
-      {"s": "b", "en": "Yes, it's a brass insert. I can switch to a self-tapping screw instead.", "vi": "Vâng, đó là insert đồng. Em có thể đổi sang vít tự taro."},
-      {"s": "a", "en": "Please do. And keep the cable routing away from the keep-out zone. The coax shouldn't run across the antenna area.", "vi": "Em đổi đi. Và đi dây tránh xa vùng cấm nhé. Cáp đồng trục không được chạy ngang qua vùng anten."},
+      {"s": "b", "en": "Yes, it's a brass insert. I can move the boss further away, or use a snap fit instead.", "vi": "Vâng, đó là insert đồng. Em có thể dời trụ ra xa hơn, hoặc dùng khớp gài thay vít ở chỗ đó."},
+      {"s": "a", "en": "A snap fit would be best. And keep the cable routing away from the keep-out zone. The coax shouldn't run across the antenna area.", "vi": "Dùng khớp gài là tốt nhất. Và đi dây tránh xa vùng cấm nhé. Cáp đồng trục không được chạy ngang qua vùng anten."},
       {"s": "b", "en": "Okay. Could you mark the keep-out zone on the model and send it back?", "vi": "Ok. Anh đánh dấu vùng cấm lên model rồi gửi lại em được không?"},
       {"s": "a", "en": "Sure, I'll mark it up and send it over this afternoon. Once you update the design, I'll rerun the simulation.", "vi": "Được, chiều nay anh đánh dấu rồi gửi. Khi em cập nhật thiết kế xong, anh sẽ chạy lại mô phỏng."},
       {"s": "b", "en": "Great. I'll update the bracket and send you a new version by tomorrow.", "vi": "Tốt quá. Em sẽ sửa bracket và gửi anh phiên bản mới trước ngày mai."},
@@ -74,7 +74,7 @@
     "situation_vi": "Cuộc gọi với kỹ sư dự án của xưởng khuôn sau khi nhận mẫu T1. Bạn cần nêu các lỗi (vết lõm, bavia, thiếu nhựa), thống nhất cách sửa an toàn cho khuôn và hỏi lịch mẫu T2.",
     "role_a": "Mr. Chen, project engineer at the mold supplier",
     "role_b": "You, mechanical engineer",
-    "ai_brief": "You are Mr. Chen, a project engineer at a Chinese plastic injection mold supplier, reviewing T1 samples with the customer. Explain causes of sink marks, flash and short shots, suggest fixes like coring out thick areas, adding venting or moving the gate, and say which changes need a design update from the customer. Ask the engineer to confirm changes quickly and push back if they ask for changes that are not steel-safe.",
+    "ai_brief": "You are Mr. Chen, a project engineer at a Chinese plastic injection mold supplier, reviewing T1 samples with the customer. Explain causes of sink marks, flash and short shots, suggest fixes like coring out thick areas, adding venting or moving the gate, and say which changes need a design update from the customer. Ask the engineer to confirm changes quickly and push back if they ask for changes that are not steel-safe. Be accurate about steel-safe changes: removing steel (adding vents, coring out) is steel-safe; moving a gate or adding material needs welding.",
     "lines": [
       {"s": "a", "en": "Hi, thanks for joining. We shipped the T1 samples last Friday. Did you get a chance to check them?", "vi": "Chào anh, cảm ơn đã tham gia. Thứ Sáu tuần trước bên tôi đã gửi mẫu T1. Anh đã kiểm tra chưa?"},
       {"s": "b", "en": "Yes. Overall it looks good, but there are sink marks above the bosses.", "vi": "Rồi ạ. Nhìn chung là ổn, nhưng có vết lõm ở phía trên các trụ bắt vít."},
@@ -82,9 +82,9 @@
       {"s": "b", "en": "That's fine. I'll update the model and send it to you tomorrow.", "vi": "Được. Tôi sẽ cập nhật model và gửi anh ngày mai."},
       {"s": "a", "en": "Thank you. Anything else?", "vi": "Cảm ơn anh. Còn gì nữa không?"},
       {"s": "b", "en": "There's flash along the parting line, and a short shot at the corner of the clip.", "vi": "Có bavia dọc đường phân khuôn, và bị thiếu nhựa ở góc của cái ngàm."},
-      {"s": "a", "en": "The flash we can fix by fitting the mold. For the short shot, we suggest adding venting there and moving the gate a bit closer.", "vi": "Bavia thì bên tôi sửa bằng cách rà lại khuôn. Còn thiếu nhựa, bên tôi đề xuất thêm thoát khí ở đó và dời cổng phun lại gần hơn một chút."},
+      {"s": "a", "en": "We can fix the flash by re-fitting the parting line. For the short shot, we suggest adding vents there first.", "vi": "Bavia thì bên tôi rà lại mặt phân khuôn. Còn thiếu nhựa, bên tôi đề xuất thêm thoát khí ở đó trước."},
       {"s": "b", "en": "Is that a steel-safe change? We don't want to weld the mold.", "vi": "Thay đổi đó có an toàn cho khuôn không? Chúng tôi không muốn phải hàn đắp khuôn."},
-      {"s": "a", "en": "Yes, it's steel-safe. We only remove steel, so no welding is needed.", "vi": "Có, an toàn. Bên tôi chỉ cắt bớt thép thôi, nên không cần hàn."},
+      {"s": "a", "en": "Yes. Adding vents only removes steel. Moving the gate would need welding, so we'll try vents and the process first.", "vi": "Có. Thêm thoát khí chỉ cắt bớt thép. Dời cổng phun thì phải hàn, nên bên tôi thử thoát khí và chỉnh thông số ép trước."},
       {"s": "b", "en": "Great. When can we get the T2 samples?", "vi": "Tốt quá. Khi nào chúng tôi nhận được mẫu T2?"},
       {"s": "a", "en": "If we get your updated data by Wednesday, we can send T2 samples in about two weeks.", "vi": "Nếu nhận được dữ liệu cập nhật của anh trước thứ Tư, khoảng hai tuần sau bên tôi gửi mẫu T2."}
     ]
@@ -193,7 +193,7 @@
       {"s": "a", "en": "Thanks for reaching out. I understand you're preparing for safety certification on a new mesh router?", "vi": "Cảm ơn anh đã liên hệ. Tôi hiểu là anh đang chuẩn bị chứng nhận an toàn cho một mesh router mới?"},
       {"s": "b", "en": "Yes, that's right. We'd like to start testing next month if possible.", "vi": "Vâng, đúng vậy. Chúng tôi muốn bắt đầu test vào tháng sau nếu được."},
       {"s": "a", "en": "Okay. First question: what plastic are you using for the enclosure, and does it have a UL yellow card?", "vi": "Ok. Câu hỏi đầu tiên: vỏ dùng loại nhựa gì, và có thẻ vàng UL không?"},
-      {"s": "b", "en": "We're using a flame-retardant plastic blend, rated V zero.", "vi": "Chúng tôi dùng nhựa pha trộn chống cháy, đạt cấp V-0."},
+      {"s": "b", "en": "We're using PC/ABS, rated V zero at one point five millimeters. I'll send you the yellow card.", "vi": "Chúng tôi dùng PC/ABS, đạt V-0 ở độ dày một phẩy năm mi-li-mét. Tôi sẽ gửi chị thẻ vàng."},
       {"s": "a", "en": "Good. Please make sure the rated thickness is equal to or thinner than your minimum wall. Otherwise we'll need extra flammability testing.", "vi": "Tốt. Anh lưu ý độ dày được chứng nhận phải bằng hoặc mỏng hơn thành mỏng nhất của vỏ. Nếu không sẽ phải test cháy thêm."},
       {"s": "b", "en": "Our minimum wall is thicker than the rated thickness, so it should be fine.", "vi": "Thành mỏng nhất của chúng tôi dày hơn độ dày được chứng nhận, nên chắc là ổn."},
       {"s": "a", "en": "Great. How many samples can you provide? For safety we usually need three full units, plus spare enclosures for the heat and impact tests.", "vi": "Tốt. Anh cung cấp được bao nhiêu mẫu? Về an toàn thường cần ba máy hoàn chỉnh, cộng thêm vỏ dự phòng cho test nhiệt và test va đập."},
@@ -270,7 +270,7 @@
       {"s": "a", "en": "And what about the screw holes?", "vi": "Còn lỗ vít thì sao?"},
       {"s": "b", "en": "We'll change them to slotted holes, so installers can adjust the position.", "vi": "Chúng tôi sẽ đổi sang lỗ ô-van để thợ lắp có thể điều chỉnh vị trí."},
       {"s": "a", "en": "Okay. When can we see samples? And will the new bracket work with units already in the field?", "vi": "Ok. Khi nào chúng tôi xem được mẫu? Và giá mới có dùng được với các thiết bị đã bán ra không?"},
-      {"s": "b", "en": "Yes, it'll be backward compatible. We can send printed samples in two weeks.", "vi": "Có, nó tương thích ngược. Chúng tôi có thể gửi mẫu in trong hai tuần."}
+      {"s": "b", "en": "Yes, it'll be backward compatible. We can send 3D-printed samples in two weeks.", "vi": "Có, nó tương thích ngược. Chúng tôi có thể gửi mẫu in 3D trong hai tuần."}
     ]
   },
   {
@@ -317,6 +317,98 @@
       {"s": "b", "en": "Two o'clock works. I'll send a calendar invite and the test data before the meeting.", "vi": "Hai giờ được. Tôi sẽ gửi lời mời lịch họp và dữ liệu test trước buổi họp."},
       {"s": "a", "en": "Great. And maybe join from the office this time, just in case. Talk tomorrow!", "vi": "Tốt. Lần này anh vào họp từ văn phòng cho chắc nhé. Mai nói chuyện tiếp!"},
       {"s": "b", "en": "Will do. Sorry again, and thanks for your patience.", "vi": "Vâng. Một lần nữa xin lỗi, và cảm ơn chị đã kiên nhẫn."}
+    ]
+  },
+  {
+    "id": "evt-build-review",
+    "title_vi": "Review kết quả build EVT với nhà máy lắp ráp",
+    "title_en": "EVT build review with the assembly factory",
+    "situation_vi": "Kỹ sư NPI của nhà máy báo cáo kết quả build EVT: tỉ lệ đạt và hai lỗi lắp ráp (khớp gài quá chặt làm nứt nắp, trụ vít bị toét ren). Bạn cần hỏi rõ số liệu, giải thích hướng sửa và chốt thay đổi thiết kế trước DVT.",
+    "role_a": "Mr. Zhang, NPI engineer at the assembly factory",
+    "role_b": "You, mechanical engineer",
+    "ai_brief": "You are Mr. Zhang, the NPI engineer at the assembly factory, reviewing the EVT build results with the mechanical engineer. Report the yield and two assembly issues (a snap fit that is too tight and cracks the cover, and a screw boss that strips), and ask whether the design will change before DVT. Ask for specific dimensions, torque values and dates.",
+    "lines": [
+      {"s": "a", "en": "Morning. We finished the EVT build yesterday. We built fifty units, and forty-four passed the functional test.", "vi": "Chào anh. Hôm qua bên tôi build EVT xong. Làm năm mươi máy, bốn mươi bốn máy đạt test chức năng."},
+      {"s": "b", "en": "Thanks. What happened to the six units that failed?", "vi": "Cảm ơn anh. Sáu máy không đạt bị lỗi gì vậy?"},
+      {"s": "a", "en": "Four were electrical, and the hardware team is checking them. The other two had cracked snap fits on the top cover.", "vi": "Bốn máy lỗi điện, nhóm phần cứng đang kiểm tra. Hai máy còn lại bị nứt khớp gài ở nắp trên."},
+      {"s": "b", "en": "Cracked during assembly? Is the snap fit too tight?", "vi": "Nứt lúc lắp à? Khớp gài bị chặt quá phải không?"},
+      {"s": "a", "en": "Yes. Operators have to press really hard to close the cover. We measured the undercut at zero point eight millimeters, but your drawing says zero point five.", "vi": "Đúng vậy. Công nhân phải ấn rất mạnh mới đóng được nắp. Bên tôi đo độ gài được không phẩy tám mi-li-mét, trong khi bản vẽ của anh là không phẩy năm."},
+      {"s": "b", "en": "So the parts are out of spec. I'll get the tool fixed and add a lead-in angle.", "vi": "Vậy là chi tiết không đạt thông số. Tôi sẽ cho sửa khuôn và thêm góc dẫn hướng cho khớp gài."},
+      {"s": "a", "en": "Okay. The second issue is the bottom screw. About one in ten bosses strip when we drive the screw.", "vi": "Được. Vấn đề thứ hai là vít ở đáy. Khoảng một phần mười số trụ bị toét ren khi bắt vít."},
+      {"s": "b", "en": "What torque setting are you using on the screwdriver?", "vi": "Bên anh đang đặt lực siết bao nhiêu trên tua vít?"},
+      {"s": "a", "en": "Zero point five newton meters, as per your work instruction. The hole in the boss also looks a bit big.", "vi": "Không phẩy năm niu-tơn mét, theo hướng dẫn công việc của bên anh. Lỗ trong trụ cũng có vẻ hơi to."},
+      {"s": "b", "en": "I'll drop the torque to zero point four and make the hole zero point one smaller.", "vi": "Tôi sẽ giảm lực siết xuống không phẩy bốn và làm lỗ nhỏ đi không phẩy một mi-li-mét."},
+      {"s": "a", "en": "Good. So the design will change before DVT? We need the final data by the end of this month to keep the DVT date.", "vi": "Tốt. Vậy thiết kế sẽ thay đổi trước DVT phải không? Bên tôi cần dữ liệu cuối trước cuối tháng này để giữ ngày DVT."},
+      {"s": "b", "en": "Yes, both changes will be in. I'll release the updated drawings by next Friday.", "vi": "Đúng vậy, cả hai thay đổi sẽ được cập nhật. Tôi sẽ phát hành bản vẽ mới trước thứ Sáu tuần sau."}
+    ]
+  },
+  {
+    "id": "price-negotiation-supplier",
+    "title_vi": "Đàm phán giá khuôn với nhà cung cấp",
+    "title_en": "Negotiating a tooling quote with the mold maker",
+    "situation_vi": "Báo giá khuôn nắp trên cao hơn ngân sách 15%. Bạn cần hiểu vì sao giá cao (loại thép, số lòng khuôn) và đàm phán đánh đổi như giảm số lòng khuôn, đổi thép hoặc chấp nhận thời gian làm khuôn dài hơn.",
+    "role_a": "Amy, sales manager at the mold maker",
+    "role_b": "You, mechanical engineer",
+    "ai_brief": "You are Amy, the sales manager at a mold maker. Your quote for the top cover tool is 15% over the engineer's budget. Defend the price with the steel grade and cavity count, but be open to trade-offs such as fewer cavities, a longer lead time or a different steel. Do not drop the price without getting something back.",
+    "lines": [
+      {"s": "a", "en": "Hi, thanks for your time. Did you get a chance to look at our quote for the top cover tool?", "vi": "Chào anh, cảm ơn anh đã dành thời gian. Anh đã xem báo giá khuôn nắp trên của bên em chưa?"},
+      {"s": "b", "en": "Yes, thanks. To be honest, it's about fifteen percent over our budget.", "vi": "Rồi, cảm ơn em. Nói thật là nó cao hơn ngân sách bên anh khoảng mười lăm phần trăm."},
+      {"s": "a", "en": "I understand, but this is a two-cavity tool in S136. It's hardened steel, great for a high-gloss finish and very long tool life.", "vi": "Em hiểu, nhưng đây là khuôn hai lòng bằng thép S136. Thép đã tôi cứng, rất hợp với bề mặt bóng cao và tuổi thọ khuôn rất dài."},
+      {"s": "b", "en": "Our volume is about two hundred thousand units. Do we really need two cavities?", "vi": "Sản lượng bên anh khoảng hai trăm nghìn máy. Mình có thật sự cần hai lòng khuôn không?"},
+      {"s": "a", "en": "With one cavity, the tool price drops by about twenty percent. But your part price goes up, because each shot makes only one part.", "vi": "Nếu làm một lòng, giá khuôn giảm khoảng hai mươi phần trăm. Nhưng giá chi tiết sẽ tăng, vì mỗi lần ép chỉ ra một sản phẩm."},
+      {"s": "b", "en": "How much would the part price go up? I need to compare the total cost.", "vi": "Giá chi tiết tăng khoảng bao nhiêu? Anh cần so sánh tổng chi phí."},
+      {"s": "a", "en": "About eight cents per part. Another option is NAK eighty instead of S136. It's pre-hardened, cheaper to machine, and still fine for your volume.", "vi": "Khoảng tám xu mỗi chi tiết. Một phương án khác là dùng NAK eighty thay cho S136. Thép này đã tôi sẵn, gia công rẻ hơn mà vẫn đủ cho sản lượng của anh."},
+      {"s": "b", "en": "That adds up over two hundred thousand units. What would NAK eighty save us?", "vi": "Với hai trăm nghìn máy thì số đó cộng lại khá lớn. Đổi sang NAK eighty thì tiết kiệm được bao nhiêu?"},
+      {"s": "a", "en": "Around eight percent. And if you can accept six weeks lead time instead of five, I can take off another five percent.", "vi": "Khoảng tám phần trăm. Và nếu anh chấp nhận thời gian làm khuôn sáu tuần thay vì năm tuần, em giảm thêm được năm phần trăm nữa."},
+      {"s": "b", "en": "We can live with six weeks. Can you get to fifteen percent off in total?", "vi": "Sáu tuần thì bên anh chấp nhận được. Em giảm tổng cộng mười lăm phần trăm được không?"},
+      {"s": "a", "en": "Fifteen is hard. I can do thirteen, if you pay forty percent up front instead of thirty.", "vi": "Mười lăm thì khó. Em làm được mười ba, nếu anh trả trước bốn mươi phần trăm thay vì ba mươi."},
+      {"s": "b", "en": "Thirteen could work. I'll check the payment terms with purchasing. Please send a revised quote.", "vi": "Mười ba thì có thể được. Anh sẽ hỏi bộ phận mua hàng về điều kiện thanh toán. Em gửi lại báo giá mới nhé."}
+    ]
+  },
+  {
+    "id": "design-review-defense",
+    "title_vi": "Bảo vệ thiết kế trong buổi design review",
+    "title_en": "Defending your design in a design review",
+    "situation_vi": "Trong buổi design review, product manager chất vấn việc bạn làm vỏ dày hơn và dùng kiểu vít giấu. Bạn cần giải thích lý do, chi phí và nói rõ đánh đổi của từng phương án.",
+    "role_a": "Sarah, product manager",
+    "role_b": "You, mechanical engineer",
+    "ai_brief": "You are Sarah, a product manager in a design review. Challenge the engineer's choice of a thicker enclosure and a hidden screw design. Ask why, what it costs, and whether there is a cheaper option. Accept the design only if the engineer explains the trade-off clearly.",
+    "lines": [
+      {"s": "a", "en": "Okay, before we move on, I have a couple of questions about the enclosure. Why is it thicker than the last model?", "vi": "Ok, trước khi chuyển phần khác, chị có vài câu hỏi về vỏ. Sao vỏ này dày hơn mẫu trước?"},
+      {"s": "b", "en": "We added two millimeters for airflow. The new chip runs a lot hotter.", "vi": "Bọn em tăng thêm hai mi-li-mét để thông gió. Chip mới nóng hơn nhiều."},
+      {"s": "a", "en": "But marketing wants it slim. Couldn't we keep the old height and use a bigger heat sink instead?", "vi": "Nhưng marketing muốn máy mỏng. Mình không giữ chiều cao cũ và dùng tản nhiệt to hơn được à?"},
+      {"s": "b", "en": "We tried that in simulation. The surface still hits sixty-five degrees, which fails our touch temperature spec.", "vi": "Bọn em đã thử trong mô phỏng. Bề mặt vẫn lên tới sáu mươi lăm độ, vượt giới hạn nhiệt độ chạm tay."},
+      {"s": "a", "en": "Okay, that's clear. What about the hidden screws? Why not just put visible screws on the bottom?", "vi": "Ok, rõ rồi. Còn vít giấu thì sao? Sao không dùng vít lộ ở đáy cho đơn giản?"},
+      {"s": "b", "en": "The ID team wants a clean bottom, and it stops users from opening the unit.", "vi": "Nhóm ID muốn mặt đáy gọn gàng, và nó cũng tránh việc người dùng tự mở máy."},
+      {"s": "a", "en": "And what does that cost us?", "vi": "Vậy nó làm mình tốn thêm bao nhiêu?"},
+      {"s": "b", "en": "About five cents per unit, for the rubber feet over the screws. Tooling cost doesn't change.", "vi": "Khoảng năm xu mỗi máy, cho chân cao su che vít. Chi phí khuôn không đổi."},
+      {"s": "a", "en": "Five cents adds up at our volume. Is there a cheaper option?", "vi": "Năm xu nhân với sản lượng của mình là nhiều đấy. Có phương án nào rẻ hơn không?"},
+      {"s": "b", "en": "We could use the product label to cover them. The trade-off is it may peel off.", "vi": "Mình có thể dùng nhãn sản phẩm để che vít. Bù lại thì nhãn có thể bị bong."},
+      {"s": "a", "en": "Okay, that's a clear trade-off. Let's keep the rubber feet for now, but send me both costs in writing.", "vi": "Ok, đánh đổi như vậy là rõ. Tạm thời giữ chân cao su, nhưng em gửi chị chi phí của cả hai phương án bằng văn bản nhé."},
+      {"s": "b", "en": "Will do. I'll send a short summary of both options after the meeting.", "vi": "Vâng ạ. Họp xong em sẽ gửi chị bản tóm tắt ngắn cả hai phương án."}
+    ]
+  },
+  {
+    "id": "schedule-pushback",
+    "title_vi": "Từ chối khéo khi bị ép kéo sớm lịch DVT",
+    "title_en": "Pushing back on an earlier DVT date",
+    "situation_vi": "Khách hàng muốn nhận mẫu DVT sớm hai tuần và project manager ép bạn đồng ý. Bạn cần từ chối khéo, nêu lý do cụ thể, rồi đưa ra phương án khả thi kèm rủi ro của từng phương án.",
+    "role_a": "Linh, project manager",
+    "role_b": "You, mechanical engineer",
+    "ai_brief": "You are Linh, the project manager. The customer wants DVT samples two weeks earlier. Push the engineer to agree. If the engineer says no, ask what is possible and what risk each option carries. Respect clear reasons, but push back on vague ones.",
+    "lines": [
+      {"s": "a", "en": "I just got off a call with the customer. They want the DVT samples two weeks earlier. Can we make that work?", "vi": "Chị vừa nói chuyện với khách hàng xong. Họ muốn nhận mẫu DVT sớm hai tuần. Mình làm được không em?"},
+      {"s": "b", "en": "I see the urgency, but two weeks earlier isn't realistic with the current plan.", "vi": "Em hiểu là gấp, nhưng sớm hai tuần thì không thực tế với kế hoạch hiện tại."},
+      {"s": "a", "en": "Why not? You said the T2 parts look good. I need a real reason to give the customer.", "vi": "Sao lại không? Em bảo mẫu T2 trông ổn mà. Chị cần lý do cụ thể để nói với khách."},
+      {"s": "b", "en": "The parts still need two fixes. The mold shop needs ten days, then texturing takes another week.", "vi": "Chi tiết vẫn còn hai lỗi phải sửa. Xưởng khuôn cần mười ngày, sau đó làm vân bề mặt mất thêm một tuần nữa."},
+      {"s": "a", "en": "Okay, that's clear. So what is possible? Give me some options.", "vi": "Ok, vậy thì rõ rồi. Thế mình làm được gì? Em cho chị vài phương án."},
+      {"s": "b", "en": "Option one: we skip texturing and build DVT with polished parts. That saves one week.", "vi": "Phương án một: bỏ bước làm vân, build DVT bằng chi tiết bóng. Như vậy tiết kiệm được một tuần."},
+      {"s": "a", "en": "What's the risk with that?", "vi": "Rủi ro của phương án đó là gì?"},
+      {"s": "b", "en": "The parts aren't production intent, so we'd have to redo the scratch and cosmetic tests later.", "vi": "Chi tiết không giống hàng sản xuất thật, nên sau này mình phải làm lại test trầy xước và test ngoại quan."},
+      {"s": "a", "en": "Hmm, I don't love that. And option two?", "vi": "Hừm, chị không thích phương án đó lắm. Còn phương án hai?"},
+      {"s": "b", "en": "Option two: we hand-build ten units early for their software team. The main build stays.", "vi": "Phương án hai: mình lắp tay sớm mười máy cho nhóm phần mềm bên khách. Đợt build chính giữ nguyên."},
+      {"s": "a", "en": "That could work if they only need units for software. What's the risk?", "vi": "Phương án đó có thể được, nếu khách chỉ cần máy để làm phần mềm. Rủi ro là gì?"},
+      {"s": "b", "en": "Hand-built units aren't representative, so they're only for software. I'll confirm with the mold shop today.", "vi": "Máy lắp tay không đại diện cho hàng thật, nên chỉ dùng cho phần mềm. Hôm nay em sẽ xác nhận lại với xưởng khuôn."}
     ]
   }
 ]

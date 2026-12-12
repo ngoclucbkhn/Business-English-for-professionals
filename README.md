@@ -3,18 +3,20 @@
 Ứng dụng web cá nhân luyện **phản xạ nói** tiếng Anh cho kỹ sư cơ khí thiết kế sản phẩm viễn thông (Mesh Wi-Fi, ONT, smart home).
 
 ## Cách học
-- **Luyện nói (ôn tập ngắt quãng):** nhìn câu tiếng Việt, nói to câu tiếng Anh, máy chấm từng từ, rồi nghe câu mẫu. Tự chấm Quên / Khó / Được / Dễ để hẹn ngày ôn lại.
-- **Hội thoại:** 14 tình huống (review vỏ RF, khuôn T1, drop test DVT, chứng nhận, ECN...). Nghe cả bài hoặc đóng vai kỹ sư.
-- **Nói với AI:** AI đóng vai đồng nghiệp, nhà cung cấp, khách hàng; sửa câu sau mỗi lượt và nhận xét cuối buổi.
-- **Mẫu câu:** 20 khung câu thông dụng, mỗi khung 4–5 câu.
+- **Luyện nói (ôn tập ngắt quãng):** câu mới được giới thiệu trước (nghe, nói theo 2 lần), vài thẻ sau mới quay lại để tự nhớ và lặp lại một lần nữa trong buổi. Nhìn câu tiếng Việt, nói to câu tiếng Anh, máy chấm từng từ và đo thời gian bắt đầu nói để gợi ý điểm. Gợi ý theo bậc; đã xem đáp án hoặc gõ thì chỉ chấm được Quên/Khó. Câu mới xen kẽ chủ đề, ưu tiên chủ đề dùng nhiều. Có giới hạn thời gian tùy chọn, làm mờ cue với câu đã quen, biến thể do AI tạo cho câu đã thuộc.
+- **Luyện cụm 3 phút:** nói nhanh các cụm cần nhớ.
+- **Hội thoại:** 18 tình huống. Nghe cả bài hoặc đóng vai kỹ sư; lượt nói của bạn cũng được đưa vào ôn tập.
+- **Nói với AI:** AI đóng vai đồng nghiệp, nhà cung cấp, khách hàng; sửa câu sau mỗi lượt và nhận xét cuối buổi. **Chuẩn bị họp:** gõ chủ đề, AI soạn 10 câu đưa lên đầu phần Luyện nói.
+- **Mẫu câu:** 20 khung câu, mỗi khung 9 câu, có chế độ khó; cũng được đưa vào ôn tập.
 - **Nghe & nhại:** shadowing theo chủ đề.
 
 ## Cấu trúc
-- `data/sentences.txt`: `@mã|Tên chủ đề`, sau đó mỗi dòng `câu tiếng Anh|nghĩa tiếng Việt|cụm cần nhớ`.
-- `data/patterns.txt`: `#khung|nghĩa|ghi chú`, sau đó `câu|nghĩa`.
+- `data/sentences.txt`: `@mã|Tên chủ đề`, sau đó mỗi dòng `câu tiếng Anh|nghĩa tiếng Việt|cụm cần nhớ|cách nói khác 1;cách nói khác 2|nghĩa của cụm`. Nghĩa tiếng Việt có thể mở đầu bằng `[ngữ cảnh]`.
+- `data/patterns.txt`: `#khung|nghĩa|ghi chú`, sau đó `câu|nghĩa|[phần thay vào khung]`.
 - `data/dialogues.json`: hội thoại tình huống.
+- `data/renames.txt`: `câu cũ|câu mới`. Khi sửa câu tiếng Anh, thêm một dòng ở đây để giữ tiến độ học của câu đó.
 - `template.html`: giao diện và logic.
-- `build.py`: ghép dữ liệu vào `template.html` thành `index.html`.
+- `build.py`: kiểm tra dữ liệu (báo lỗi kèm số dòng), ghép vào `template.html` thành `index.html`.
 
 Thêm câu: sửa file trong `data/`, chạy `python3 build.py`, mở `index.html`.
 

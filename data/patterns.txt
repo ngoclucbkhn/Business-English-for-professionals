@@ -1,102 +1,200 @@
 #Could you ___?|Bạn ... được không?|Nhờ ai đó làm việc gì một cách lịch sự.
-Could you send me the drawing?|Bạn gửi tôi bản vẽ được không?
-Could you check this dimension?|Bạn kiểm tra kích thước này được không?
-Could you explain that again?|Bạn giải thích lại được không?
-Could you call me back later?|Bạn gọi lại cho tôi sau được không?
-Could you join the meeting this afternoon?|Chiều nay bạn tham gia họp được không?
+Could you send me the drawing?|Bạn gửi tôi bản vẽ được không?|[gửi tôi bản vẽ]
+Could you check this dimension?|Bạn kiểm tra kích thước này được không?|[kiểm tra kích thước này]
+Could you explain that again?|Bạn giải thích lại được không?|[giải thích lại]
+Could you call me back later?|Bạn gọi lại cho tôi sau được không?|[gọi lại cho tôi sau]
+Could you join the meeting this afternoon?|Chiều nay bạn tham gia họp được không?|[tham gia họp chiều nay]
+Could you share the latest STEP file?|Bạn chia sẻ file STEP mới nhất được không?|[chia sẻ file STEP mới nhất]
+Could you ask Minh to update the BOM?|Bạn nhờ Minh cập nhật BOM được không?|[nhờ Minh cập nhật BOM]
+Could you book a room for the DVT review?|Bạn đặt phòng cho buổi review DVT được không?|[đặt phòng cho buổi review DVT]
+Could you send the drop test video to the supplier?|Bạn gửi video thử rơi cho nhà cung cấp được không?|[gửi video thử rơi cho nhà cung cấp]
 #Could you walk me through ___?|Bạn giải thích từng bước ... cho tôi được không?|Nhờ người khác giải thích chi tiết, từng bước.
-Could you walk me through the assembly process?|Bạn giải thích từng bước quy trình lắp ráp cho tôi được không?
-Could you walk me through the test results?|Bạn giải thích kết quả thử nghiệm cho tôi được không?
-Could you walk me through the new design?|Bạn giải thích thiết kế mới cho tôi được không?
-Could you walk me through your calculation?|Bạn giải thích phép tính của bạn cho tôi được không?
+Could you walk me through the assembly process?|Bạn giải thích từng bước quy trình lắp ráp cho tôi được không?|[quy trình lắp ráp]
+Could you walk me through the test results?|Bạn giải thích kết quả thử nghiệm cho tôi được không?|[kết quả thử nghiệm]
+Could you walk me through the new design?|Bạn giải thích thiết kế mới cho tôi được không?|[thiết kế mới]
+Could you walk me through your calculation?|Bạn giải thích phép tính của bạn cho tôi được không?|[phép tính của bạn]
+Could you walk me through the tooling schedule?|Bạn giải thích từng bước lịch làm khuôn cho tôi được không?|[lịch làm khuôn]
+Could you walk me through the thermal simulation?|Bạn giải thích từng bước mô phỏng nhiệt cho tôi được không?|[mô phỏng nhiệt]
+Could you walk me through the drop test setup?|Bạn giải thích từng bước cách bố trí thử rơi cho tôi được không?|[cách bố trí thử rơi]
+Could you walk me through the changes in version two?|Bạn giải thích từng bước các thay đổi trong phiên bản hai cho tôi được không?|[các thay đổi trong phiên bản hai]
+Could you walk me through the PVT build plan?|Bạn giải thích từng bước kế hoạch build PVT cho tôi được không?|[kế hoạch build PVT]
 #I'm calling about ___.|Tôi gọi về việc ...|Câu mở đầu cuộc gọi, nói ngay lý do.
-I'm calling about the delivery date.|Tôi gọi về ngày giao hàng.
-I'm calling about the quotation you sent.|Tôi gọi về báo giá bạn đã gửi.
-I'm calling about the T1 samples.|Tôi gọi về mẫu T1.
-I'm calling about tomorrow's meeting.|Tôi gọi về cuộc họp ngày mai.
+I'm calling about the delivery date.|Tôi gọi về ngày giao hàng.|[ngày giao hàng]
+I'm calling about the quotation you sent.|Tôi gọi về báo giá bạn đã gửi.|[báo giá bạn đã gửi]
+I'm calling about the T1 samples.|Tôi gọi về mẫu T1.|[mẫu T1]
+I'm calling about tomorrow's meeting.|Tôi gọi về cuộc họp ngày mai.|[cuộc họp ngày mai]
+I'm calling about the mold modification.|Tôi gọi về việc sửa khuôn.|[việc sửa khuôn]
+I'm calling about the color mismatch on the top cover.|Tôi gọi về việc lệch màu ở nắp trên.|[việc lệch màu ở nắp trên]
+I'm calling about the ONT housing order.|Tôi gọi về đơn hàng vỏ ONT.|[đơn hàng vỏ ONT]
+I'm calling about the invoice from last month.|Tôi gọi về hóa đơn tháng trước.|[hóa đơn tháng trước]
+I'm calling about the failed drop test.|Tôi gọi về lần thử rơi bị lỗi.|[lần thử rơi bị lỗi]
 #I'm working on ___.|Tôi đang làm ...|Báo cáo việc đang làm trong buổi họp ngắn.
-I'm working on the drawings.|Tôi đang làm bản vẽ.
-I'm working on the test report.|Tôi đang làm báo cáo thử nghiệm.
-I'm working on a new bracket.|Tôi đang làm một giá đỡ mới.
-I'm working on the cost reduction.|Tôi đang làm phần giảm chi phí.
+I'm working on the drawings.|Tôi đang làm bản vẽ.|[bản vẽ]
+I'm working on the test report.|Tôi đang làm báo cáo thử nghiệm.|[báo cáo thử nghiệm]
+I'm working on a new bracket.|Tôi đang làm một giá đỡ mới.|[một giá đỡ mới]
+I'm working on the cost reduction.|Tôi đang làm phần giảm chi phí.|[phần giảm chi phí]
+I'm working on the mesh router enclosure.|Tôi đang làm vỏ bộ phát mesh.|[vỏ bộ phát mesh]
+I'm working on the heat sink for the ONT.|Tôi đang làm tản nhiệt cho ONT.|[tản nhiệt cho ONT]
+I'm working on the DFM feedback from the supplier.|Tôi đang làm phần góp ý DFM từ nhà cung cấp.|[phần góp ý DFM từ nhà cung cấp]
+I'm working on the snap fit design.|Tôi đang làm thiết kế ngàm.|[thiết kế ngàm]
+I'm working on the packaging for the smart plug.|Tôi đang làm bao bì cho ổ cắm thông minh.|[bao bì cho ổ cắm thông minh]
 #We need to ___.|Chúng ta cần ...|Nêu việc cần làm.
-We need to replace the cover.|Chúng ta cần thay nắp.
-We need to reduce the cost.|Chúng ta cần giảm chi phí.
-We need to finish by Friday.|Chúng ta cần xong trước thứ Sáu.
-We need to talk to the customer.|Chúng ta cần nói chuyện với khách hàng.
-We need to update the drawing.|Chúng ta cần cập nhật bản vẽ.
+We need to replace the bottom cover.|Chúng ta cần thay nắp dưới.|[thay nắp dưới]
+We need to reduce the cost.|Chúng ta cần giảm chi phí.|[giảm chi phí]
+We need to finish by Friday.|Chúng ta cần xong trước thứ Sáu.|[xong trước thứ Sáu]
+We need to talk to the customer.|Chúng ta cần nói chuyện với khách hàng.|[nói chuyện với khách hàng]
+We need to update the drawing.|Chúng ta cần cập nhật bản vẽ.|[cập nhật bản vẽ]
+We need to add more draft angle.|Chúng ta cần thêm góc thoát khuôn.|[thêm góc thoát khuôn]
+We need to repeat the thermal test.|Chúng ta cần làm lại thử nghiệm nhiệt.|[làm lại thử nghiệm nhiệt]
+We need to freeze the design by next Monday.|Chúng ta cần chốt thiết kế trước thứ Hai tuần sau.|[chốt thiết kế trước thứ Hai tuần sau]
+We need to get approval from Lan.|Chúng ta cần xin Lan duyệt.|[xin Lan duyệt]
 #Let's ___.|Hãy ... / Chúng ta ... nhé.|Đề nghị cả nhóm cùng làm.
-Let's start with the first item.|Hãy bắt đầu với nội dung đầu tiên.
-Let's take a short break.|Chúng ta nghỉ một chút nhé.
-Let's move on to the next point.|Chúng ta chuyển sang ý tiếp theo.
-Let's check the data first.|Hãy kiểm tra dữ liệu trước.
+Let's start with the open issues.|Hãy bắt đầu với các lỗi còn tồn đọng.|[bắt đầu với các lỗi còn tồn đọng]
+Let's take a short break.|Chúng ta nghỉ một chút nhé.|[nghỉ một chút]
+Let's move on to the tooling update.|Chúng ta chuyển sang phần cập nhật khuôn.|[chuyển sang phần cập nhật khuôn]
+Let's check the data first.|Hãy kiểm tra dữ liệu trước.|[kiểm tra dữ liệu trước]
+Let's review the EVT issues one by one.|Hãy xem lại từng lỗi EVT một.|[xem lại từng lỗi EVT một]
+Let's ask the supplier for a second quote.|Hãy xin nhà cung cấp thêm một báo giá nữa.|[xin nhà cung cấp thêm một báo giá nữa]
+Let's wait for the drop test results.|Chúng ta đợi kết quả thử rơi nhé.|[đợi kết quả thử rơi]
+Let's set up a call with the factory.|Hãy sắp xếp một cuộc gọi với nhà máy.|[sắp xếp một cuộc gọi với nhà máy]
+Let's keep the current gate location.|Chúng ta giữ vị trí cổng phun hiện tại nhé.|[giữ vị trí cổng phun hiện tại]
 #What if we ___?|Nếu chúng ta ... thì sao?|Đưa ra phương án một cách nhẹ nhàng.
-What if we change the material?|Nếu chúng ta đổi vật liệu thì sao?
-What if we add a rib here?|Nếu chúng ta thêm gân ở đây thì sao?
-What if we use a different supplier?|Nếu chúng ta dùng nhà cung cấp khác thì sao?
-What if we move the vents to the side?|Nếu chúng ta dời lỗ thông gió sang bên thì sao?
+What if we change the material to nylon?|Nếu chúng ta đổi vật liệu sang nylon thì sao?|[đổi vật liệu sang nylon]
+What if we add a rib here?|Nếu chúng ta thêm gân ở đây thì sao?|[thêm gân ở đây]
+What if we use a different supplier?|Nếu chúng ta dùng nhà cung cấp khác thì sao?|[dùng nhà cung cấp khác]
+What if we move the vents to the side?|Nếu chúng ta dời lỗ thông gió sang bên thì sao?|[dời lỗ thông gió sang bên]
+What if we make the wall a bit thicker?|Nếu chúng ta làm thành dày hơn một chút thì sao?|[làm thành dày hơn một chút]
+What if we push the deadline to next month?|Nếu chúng ta lùi hạn chót sang tháng sau thì sao?|[lùi hạn chót sang tháng sau]
+What if we use screws instead of snaps?|Nếu chúng ta dùng vít thay cho ngàm thì sao?|[dùng vít thay cho ngàm]
+What if we skip the second EVT build?|Nếu chúng ta bỏ đợt build EVT thứ hai thì sao?|[bỏ đợt build EVT thứ hai]
+What if we ask Hung to run the test tonight?|Nếu chúng ta nhờ Hùng chạy thử nghiệm tối nay thì sao?|[nhờ Hùng chạy thử nghiệm tối nay]
 #How about ___?|Hay là ...?|Gợi ý một lựa chọn. Sau How about là động từ thêm -ing hoặc danh từ.
-How about meeting on Thursday?|Hay là họp vào thứ Năm?
-How about using a standard screw?|Hay là dùng vít tiêu chuẩn?
-How about testing it again tomorrow?|Hay là mai thử lại?
-How about asking the supplier?|Hay là hỏi nhà cung cấp?
+How about meeting on Thursday?|Hay là họp vào thứ Năm?|[họp vào thứ Năm]
+How about using a standard screw?|Hay là dùng vít tiêu chuẩn?|[dùng vít tiêu chuẩn]
+How about testing it again tomorrow?|Hay là mai thử lại?|[mai thử lại]
+How about asking the supplier?|Hay là hỏi nhà cung cấp?|[hỏi nhà cung cấp]
+How about a matte finish instead?|Hay là dùng bề mặt nhám thay vào đó?|[bề mặt nhám thay vào đó]
+How about moving the LED closer to the edge?|Hay là dời đèn LED sát mép hơn?|[dời đèn LED sát mép hơn]
+How about lunch after the design review?|Hay là ăn trưa sau buổi review thiết kế?|[ăn trưa sau buổi review thiết kế]
+How about sending the samples by express?|Hay là gửi mẫu bằng chuyển phát nhanh?|[gửi mẫu bằng chuyển phát nhanh]
+How about asking Linh to check the tolerance stack?|Hay là nhờ Linh kiểm tra chuỗi dung sai?|[nhờ Linh kiểm tra chuỗi dung sai]
 #I'm not sure ___.|Tôi không chắc ...|Bày tỏ nghi ngờ mà không phản đối thẳng.
-I'm not sure it will work.|Tôi không chắc cách đó hiệu quả.
-I'm not sure we can finish on time.|Tôi không chắc chúng ta xong kịp.
-I'm not sure that's correct.|Tôi không chắc điều đó đúng.
-I'm not sure what the customer wants.|Tôi không chắc khách hàng muốn gì.
+I'm not sure it will work.|Tôi không chắc cách đó hiệu quả.|[cách đó hiệu quả]
+I'm not sure we can finish on time.|Tôi không chắc chúng ta xong kịp.|[chúng ta xong kịp]
+I'm not sure that's correct.|Tôi không chắc điều đó đúng.|[điều đó đúng]
+I'm not sure what the customer wants.|Tôi không chắc khách hàng muốn gì.|[khách hàng muốn gì]
+I'm not sure the supplier can meet that date.|Tôi không chắc nhà cung cấp kịp ngày đó.|[nhà cung cấp kịp ngày đó]
+I'm not sure this rib will pass the drop test.|Tôi không chắc gân này sẽ qua được thử rơi.|[gân này sẽ qua được thử rơi]
+I'm not sure who owns this issue.|Tôi không chắc ai phụ trách lỗi này.|[ai phụ trách lỗi này]
+I'm not sure the antenna has enough clearance.|Tôi không chắc ăng-ten có đủ khoảng hở.|[ăng-ten có đủ khoảng hở]
+I'm not sure if Tuan approved the change.|Tôi không chắc Tuấn đã duyệt thay đổi chưa.|[Tuấn đã duyệt thay đổi chưa]
 #Do you mean ___?|Ý bạn là ...?|Hỏi lại để chắc chắn hiểu đúng.
-Do you mean the old version?|Ý bạn là phiên bản cũ à?
-Do you mean this hole or that one?|Ý bạn là lỗ này hay lỗ kia?
-Do you mean next week?|Ý bạn là tuần sau à?
-Do you mean the front cover?|Ý bạn là mặt trước à?
+Do you mean the old version?|Ý bạn là phiên bản cũ à?|[phiên bản cũ]
+Do you mean this hole or that one?|Ý bạn là lỗ này hay lỗ kia?|[lỗ này hay lỗ kia]
+Do you mean next week?|Ý bạn là tuần sau à?|[tuần sau]
+Do you mean the front cover?|Ý bạn là nắp trước à?|[nắp trước]
+Do you mean the bottom housing?|Ý bạn là vỏ dưới à?|[vỏ dưới]
+Do you mean the DVT samples or the PVT samples?|Ý bạn là mẫu DVT hay mẫu PVT?|[mẫu DVT hay mẫu PVT]
+Do you mean the supplier in Shenzhen?|Ý bạn là nhà cung cấp ở Thâm Quyến à?|[nhà cung cấp ở Thâm Quyến]
+Do you mean the drop test or the vibration test?|Ý bạn là thử rơi hay thử rung?|[thử rơi hay thử rung]
+Do you mean this Friday or next Friday?|Ý bạn là thứ Sáu này hay thứ Sáu tuần sau?|[thứ Sáu này hay thứ Sáu tuần sau]
 #It depends on ___.|Còn tùy vào ...|Trả lời khi chưa thể khẳng định.
-It depends on the material.|Còn tùy vào vật liệu.
-It depends on the budget.|Còn tùy vào ngân sách.
-It depends on the customer.|Còn tùy vào khách hàng.
-It depends on how many units we need.|Còn tùy vào chúng ta cần bao nhiêu sản phẩm.
+It depends on the material.|Còn tùy vào vật liệu.|[vật liệu]
+It depends on the customer's budget.|Còn tùy vào ngân sách của khách hàng.|[ngân sách của khách hàng]
+It depends on the customer.|Còn tùy vào khách hàng.|[khách hàng]
+It depends on how many units we need.|Còn tùy vào chúng ta cần bao nhiêu sản phẩm.|[chúng ta cần bao nhiêu sản phẩm]
+It depends on the tooling lead time.|Còn tùy vào thời gian làm khuôn.|[thời gian làm khuôn]
+It depends on the thermal test results.|Còn tùy vào kết quả thử nghiệm nhiệt.|[kết quả thử nghiệm nhiệt]
+It depends on what the factory says.|Còn tùy vào nhà máy nói gì.|[nhà máy nói gì]
+It depends on the surface finish they choose.|Còn tùy vào bề mặt hoàn thiện họ chọn.|[bề mặt hoàn thiện họ chọn]
+It depends on when the PCB is ready.|Còn tùy vào khi nào bo mạch sẵn sàng.|[khi nào bo mạch sẵn sàng]
 #I'll ___ and get back to you.|Tôi sẽ ... rồi phản hồi bạn.|Hứa phản hồi sau, rất hay dùng khi chưa có câu trả lời.
-I'll check with my team and get back to you.|Tôi sẽ hỏi nhóm của tôi rồi phản hồi bạn.
-I'll ask the supplier and get back to you.|Tôi sẽ hỏi nhà cung cấp rồi phản hồi bạn.
-I'll look at the data and get back to you.|Tôi sẽ xem dữ liệu rồi phản hồi bạn.
-I'll talk to my manager and get back to you.|Tôi sẽ nói với quản lý rồi phản hồi bạn.
+I'll check with my team and get back to you.|Tôi sẽ hỏi nhóm của tôi rồi phản hồi bạn.|[hỏi nhóm của tôi]
+I'll ask the supplier and get back to you.|Tôi sẽ hỏi nhà cung cấp rồi phản hồi bạn.|[hỏi nhà cung cấp]
+I'll look at the data and get back to you.|Tôi sẽ xem dữ liệu rồi phản hồi bạn.|[xem dữ liệu]
+I'll talk to my manager and get back to you.|Tôi sẽ nói với quản lý rồi phản hồi bạn.|[nói với quản lý]
+I'll run a quick simulation and get back to you.|Tôi sẽ chạy mô phỏng nhanh rồi phản hồi bạn.|[chạy mô phỏng nhanh]
+I'll measure the samples and get back to you.|Tôi sẽ đo các mẫu rồi phản hồi bạn.|[đo các mẫu]
+I'll check the tooling schedule and get back to you.|Tôi sẽ kiểm tra lịch làm khuôn rồi phản hồi bạn.|[kiểm tra lịch làm khuôn]
+I'll confirm with Mai and get back to you.|Tôi sẽ xác nhận với Mai rồi phản hồi bạn.|[xác nhận với Mai]
+I'll review the drawing tonight and get back to you.|Tôi sẽ xem bản vẽ tối nay rồi phản hồi bạn.|[xem bản vẽ tối nay]
 #Is it possible to ___?|Có thể ... không?|Hỏi khả năng một cách lịch sự.
-Is it possible to change the deadline?|Có thể đổi hạn chót không?
-Is it possible to use a thinner wall?|Có thể làm thành mỏng hơn không?
-Is it possible to get the samples earlier?|Có thể nhận mẫu sớm hơn không?
-Is it possible to make it in one piece?|Có thể làm nó liền một khối không?
+Is it possible to change the deadline?|Có thể đổi hạn chót không?|[đổi hạn chót]
+Is it possible to use a thinner wall?|Có thể làm thành mỏng hơn không?|[làm thành mỏng hơn]
+Is it possible to get the samples earlier?|Có thể nhận mẫu sớm hơn không?|[nhận mẫu sớm hơn]
+Is it possible to make it in one piece?|Có thể làm nó liền một khối không?|[làm nó liền một khối]
+Is it possible to remove the side gate?|Có thể bỏ cổng phun bên hông không?|[bỏ cổng phun bên hông]
+Is it possible to ship the parts by air?|Có thể gửi linh kiện bằng đường hàng không không?|[gửi linh kiện bằng đường hàng không]
+Is it possible to run the drop test this week?|Có thể làm thử rơi trong tuần này không?|[làm thử rơi trong tuần này]
+Is it possible to reuse the old mold?|Có thể dùng lại khuôn cũ không?|[dùng lại khuôn cũ]
+Is it possible to lower the price by five percent?|Có thể giảm giá năm phần trăm không?|[giảm giá năm phần trăm]
 #The problem is that ___.|Vấn đề là ...|Nêu thẳng vấn đề.
-The problem is that the part is too heavy.|Vấn đề là chi tiết quá nặng.
-The problem is that we don't have enough time.|Vấn đề là chúng ta không đủ thời gian.
-The problem is that the cover gets too hot.|Vấn đề là nắp bị quá nóng.
-The problem is that the tooling is late.|Vấn đề là khuôn bị trễ.
+The problem is that the part is too heavy.|Vấn đề là chi tiết quá nặng.|[chi tiết quá nặng]
+The problem is that we don't have enough time.|Vấn đề là chúng ta không đủ thời gian.|[chúng ta không đủ thời gian]
+The problem is that the cover gets too hot.|Vấn đề là nắp bị quá nóng.|[nắp bị quá nóng]
+The problem is that the tooling is late.|Vấn đề là khuôn bị trễ.|[khuôn bị trễ]
+The problem is that the snap fit breaks easily.|Vấn đề là ngàm dễ bị gãy.|[ngàm dễ bị gãy]
+The problem is that the supplier changed the resin.|Vấn đề là nhà cung cấp đã đổi nhựa.|[nhà cung cấp đã đổi nhựa]
+The problem is that the signal is weak near the bracket.|Vấn đề là tín hiệu yếu gần giá đỡ.|[tín hiệu yếu gần giá đỡ]
+The problem is that the gap is not even.|Vấn đề là khe hở không đều.|[khe hở không đều]
+The problem is that nobody checked the tolerance.|Vấn đề là không ai kiểm tra dung sai.|[không ai kiểm tra dung sai]
 #Please make sure ___.|Vui lòng đảm bảo ...|Nhắc việc quan trọng.
-Please make sure you use the latest drawing.|Vui lòng đảm bảo bạn dùng bản vẽ mới nhất.
-Please make sure the power is off.|Vui lòng đảm bảo đã tắt nguồn.
-Please make sure all the screws are tight.|Vui lòng đảm bảo tất cả vít đã siết chặt.
-Please make sure everyone gets the file.|Vui lòng đảm bảo mọi người đều nhận được file.
+Please make sure you use the latest drawing.|Vui lòng đảm bảo bạn dùng bản vẽ mới nhất.|[bạn dùng bản vẽ mới nhất]
+Please make sure the power is off.|Vui lòng đảm bảo đã tắt nguồn.|[đã tắt nguồn]
+Please make sure all the screws are tight.|Vui lòng đảm bảo tất cả vít đã siết chặt.|[tất cả vít đã siết chặt]
+Please make sure everyone gets the file.|Vui lòng đảm bảo mọi người đều nhận được file.|[mọi người đều nhận được file]
+Please make sure the samples are labeled.|Vui lòng đảm bảo các mẫu đã được dán nhãn.|[các mẫu đã được dán nhãn]
+Please make sure the supplier gets the updated spec.|Vui lòng đảm bảo nhà cung cấp nhận được thông số mới.|[nhà cung cấp nhận được thông số mới]
+Please make sure we test at least ten units.|Vui lòng đảm bảo chúng ta thử ít nhất mười sản phẩm.|[chúng ta thử ít nhất mười sản phẩm]
+Please make sure the chamber is set to forty degrees.|Vui lòng đảm bảo buồng nhiệt được cài ở bốn mươi độ.|[buồng nhiệt được cài ở bốn mươi độ]
+Please make sure Quang joins the DVT review.|Vui lòng đảm bảo Quang tham gia buổi review DVT.|[Quang tham gia buổi review DVT]
 #Would you mind ___?|Phiền bạn ... được không?|Nhờ vả rất lịch sự. Sau mind là động từ thêm -ing.
-Would you mind checking my calculation?|Phiền bạn kiểm tra phép tính của tôi được không?
-Would you mind sending it again?|Phiền bạn gửi lại được không?
-Would you mind waiting a few minutes?|Phiền bạn đợi vài phút được không?
-Would you mind speaking a bit slower?|Phiền bạn nói chậm hơn một chút được không?
+Would you mind checking my calculation?|Phiền bạn kiểm tra phép tính của tôi được không?|[kiểm tra phép tính của tôi]
+Would you mind sending it again?|Phiền bạn gửi lại được không?|[gửi lại]
+Would you mind waiting a few minutes?|Phiền bạn đợi vài phút được không?|[đợi vài phút]
+Would you mind speaking a bit slower?|Phiền bạn nói chậm hơn một chút được không?|[nói chậm hơn một chút]
+Would you mind sharing your screen?|Phiền bạn chia sẻ màn hình được không?|[chia sẻ màn hình]
+Would you mind updating the issue list?|Phiền bạn cập nhật danh sách lỗi được không?|[cập nhật danh sách lỗi]
+Would you mind sending me the mold flow report?|Phiền bạn gửi tôi báo cáo mô phỏng dòng chảy khuôn được không?|[gửi tôi báo cáo mô phỏng dòng chảy khuôn]
+Would you mind moving our call to Tuesday?|Phiền bạn dời cuộc gọi của chúng ta sang thứ Ba được không?|[dời cuộc gọi của chúng ta sang thứ Ba]
+Would you mind taking a photo of the crack?|Phiền bạn chụp ảnh vết nứt được không?|[chụp ảnh vết nứt]
 #I'd like to ___.|Tôi muốn ...|Nói mong muốn một cách lịch sự trong họp.
-I'd like to ask a question.|Tôi muốn hỏi một câu.
-I'd like to add one more point.|Tôi muốn bổ sung một ý.
-I'd like to suggest another option.|Tôi muốn đề xuất một phương án khác.
-I'd like to confirm the order.|Tôi muốn xác nhận đơn hàng.
+I'd like to ask a question.|Tôi muốn hỏi một câu.|[hỏi một câu]
+I'd like to add one more point.|Tôi muốn bổ sung một ý.|[bổ sung một ý]
+I'd like to suggest another option.|Tôi muốn đề xuất một phương án khác.|[đề xuất một phương án khác]
+I'd like to confirm the order.|Tôi muốn xác nhận đơn hàng.|[xác nhận đơn hàng]
+I'd like to share the EVT results.|Tôi muốn chia sẻ kết quả EVT.|[chia sẻ kết quả EVT]
+I'd like to visit the factory next month.|Tôi muốn đến thăm nhà máy vào tháng sau.|[đến thăm nhà máy vào tháng sau]
+I'd like to discuss the tooling cost.|Tôi muốn thảo luận về chi phí khuôn.|[thảo luận về chi phí khuôn]
+I'd like to see the new samples before Friday.|Tôi muốn xem mẫu mới trước thứ Sáu.|[xem mẫu mới trước thứ Sáu]
+I'd like to introduce our new designer, Thao.|Tôi muốn giới thiệu nhà thiết kế mới của chúng tôi, Thảo.|[giới thiệu nhà thiết kế mới của chúng tôi, Thảo]
 #Have you ___ yet?|Bạn đã ... chưa?|Hỏi việc đã xong chưa.
-Have you finished the report yet?|Bạn đã làm xong báo cáo chưa?
-Have you sent the drawing yet?|Bạn đã gửi bản vẽ chưa?
-Have you talked to the customer yet?|Bạn đã nói chuyện với khách hàng chưa?
-Have you checked the samples yet?|Bạn đã kiểm tra mẫu chưa?
+Have you finished the report yet?|Bạn đã làm xong báo cáo chưa?|[làm xong báo cáo]
+Have you sent the drawing yet?|Bạn đã gửi bản vẽ chưa?|[gửi bản vẽ]
+Have you talked to the customer yet?|Bạn đã nói chuyện với khách hàng chưa?|[nói chuyện với khách hàng]
+Have you checked the samples yet?|Bạn đã kiểm tra mẫu chưa?|[kiểm tra mẫu]
+Have you received the quotation yet?|Bạn đã nhận được báo giá chưa?|[nhận được báo giá]
+Have you booked the test lab yet?|Bạn đã đặt phòng thí nghiệm chưa?|[đặt phòng thí nghiệm]
+Have you heard back from the supplier yet?|Bạn đã nhận được phản hồi từ nhà cung cấp chưa?|[nhận được phản hồi từ nhà cung cấp]
+Have you updated the BOM yet?|Bạn đã cập nhật BOM chưa?|[cập nhật BOM]
+Have you shown Khoa the new layout yet?|Bạn đã cho Khoa xem bố cục mới chưa?|[cho Khoa xem bố cục mới]
 #There's a problem with ___.|Có vấn đề với ...|Báo sự cố.
-There's a problem with the cooling.|Có vấn đề với phần tản nhiệt.
-There's a problem with the latest batch.|Có vấn đề với lô hàng mới nhất.
-There's a problem with the light pipe.|Có vấn đề với ống dẫn sáng.
-There's a problem with my computer.|Máy tính của tôi có vấn đề.
+There's a problem with the cooling.|Có vấn đề với phần tản nhiệt.|[phần tản nhiệt]
+There's a problem with the latest batch.|Có vấn đề với lô hàng mới nhất.|[lô hàng mới nhất]
+There's a problem with the light pipe.|Có vấn đề với ống dẫn sáng.|[ống dẫn sáng]
+There's a problem with my computer.|Máy tính của tôi có vấn đề.|[máy tính của tôi]
+There's a problem with the screw boss.|Có vấn đề với trụ bắt vít.|[trụ bắt vít]
+There's a problem with the color of the new parts.|Có vấn đề với màu của các chi tiết mới.|[màu của các chi tiết mới]
+There's a problem with the packaging drop test.|Có vấn đề với thử rơi bao bì.|[thử rơi bao bì]
+There's a problem with the ejector pins.|Có vấn đề với chốt đẩy.|[chốt đẩy]
+There's a problem with the shipment from Dongguan.|Có vấn đề với lô hàng từ Đông Quan.|[lô hàng từ Đông Quan]
 #As soon as ___, I'll let you know.|Ngay khi ..., tôi sẽ báo bạn.|Hứa thông báo ngay khi có kết quả.
-As soon as I get the results, I'll let you know.|Ngay khi có kết quả, tôi sẽ báo bạn.
-As soon as the parts arrive, I'll let you know.|Ngay khi linh kiện đến, tôi sẽ báo bạn.
-As soon as the tool is fixed, I'll let you know.|Ngay khi khuôn được sửa xong, tôi sẽ báo bạn.
-As soon as the customer replies, I'll let you know.|Ngay khi khách hàng trả lời, tôi sẽ báo bạn.
+As soon as I get the results, I'll let you know.|Ngay khi có kết quả, tôi sẽ báo bạn.|[tôi có kết quả]
+As soon as the parts arrive, I'll let you know.|Ngay khi linh kiện đến, tôi sẽ báo bạn.|[linh kiện đến]
+As soon as the tool is fixed, I'll let you know.|Ngay khi khuôn được sửa xong, tôi sẽ báo bạn.|[khuôn được sửa xong]
+As soon as the customer replies, I'll let you know.|Ngay khi khách hàng trả lời, tôi sẽ báo bạn.|[khách hàng trả lời]
+As soon as the chamber is free, I'll let you know.|Ngay khi buồng nhiệt trống, tôi sẽ báo bạn.|[buồng nhiệt trống]
+As soon as Nam signs off, I'll let you know.|Ngay khi Nam duyệt xong, tôi sẽ báo bạn.|[Nam duyệt xong]
+As soon as the supplier confirms the price, I'll let you know.|Ngay khi nhà cung cấp xác nhận giá, tôi sẽ báo bạn.|[nhà cung cấp xác nhận giá]
+As soon as the DVT build starts, I'll let you know.|Ngay khi đợt build DVT bắt đầu, tôi sẽ báo bạn.|[đợt build DVT bắt đầu]
+As soon as I hear from the lab, I'll let you know.|Ngay khi tôi nhận tin từ phòng thí nghiệm, tôi sẽ báo bạn.|[tôi nhận tin từ phòng thí nghiệm]
