@@ -1,9 +1,12 @@
-# Phản xạ nói tiếng Anh công sở
+# Phản xạ nói tiếng Anh công sở (phiên bản 1.0)
 
 Ứng dụng web cá nhân luyện **phản xạ nói** tiếng Anh cho kỹ sư cơ khí thiết kế sản phẩm viễn thông (Mesh Wi-Fi, ONT, smart home).
 
 ## Cách học
+Mở trang, vào **Luyện nói** và làm hết thẻ của ngày (khoảng 15 đến 20 phút). Thanh trên cùng cho biết còn bao nhiêu thẻ. Các bài ngắn khác nằm trong **Luyện thêm**.
+
 - **Luyện nói (ôn tập ngắt quãng):** câu mới được giới thiệu trước (nghe, nói theo 2 lần), vài thẻ sau mới quay lại để tự nhớ và lặp lại một lần nữa trong buổi. Nhìn câu tiếng Việt, nói to câu tiếng Anh, máy chấm từng từ và đo thời gian bắt đầu nói để gợi ý điểm. Gợi ý theo bậc; đã xem đáp án hoặc gõ thì chỉ chấm được Quên/Khó. Câu mới xen kẽ chủ đề, ưu tiên chủ đề dùng nhiều. Có giới hạn thời gian tùy chọn, làm mờ cue với câu đã quen, biến thể do AI tạo cho câu đã thuộc.
+- **Luyện thêm:** gồm Luyện cụm, Mẫu câu và Nghe & nhại.
 - **Luyện cụm 3 phút:** nói nhanh các cụm cần nhớ.
 - **Hội thoại:** 18 tình huống. Nghe cả bài hoặc đóng vai kỹ sư; lượt nói của bạn cũng được đưa vào ôn tập.
 - **Nói với AI:** AI đóng vai đồng nghiệp, nhà cung cấp, khách hàng; sửa câu sau mỗi lượt và nhận xét cuối buổi. **Chuẩn bị họp:** gõ chủ đề, AI soạn 10 câu đưa lên đầu phần Luyện nói.
@@ -19,5 +22,7 @@
 - `build.py`: kiểm tra dữ liệu (báo lỗi kèm số dòng), ghép vào `template.html` thành `index.html`.
 
 Thêm câu: sửa file trong `data/`, chạy `python3 build.py`, mở `index.html`.
+
+Phím tắt trên máy tính: phím cách bật micro, Enter chọn mức điểm gợi ý, 1 đến 4 chọn mức điểm.
 
 Micro (nhận giọng nói) và AI chạy khi mở trang trên claude.ai. Mở `index.html` trực tiếp vẫn luyện được bằng cách gõ hoặc tự chấm.
