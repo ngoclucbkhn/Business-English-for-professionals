@@ -28,6 +28,7 @@ button[disabled]{opacity:.4;cursor:default}
 input,select,textarea{font-size:16px;min-height:44px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);width:100%}
 textarea{min-height:110px}
 [hidden]{display:none!important}
+.typeform .clr{flex:0 0 auto}
 .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
 header.band{background:var(--band);color:var(--bandink)}
 .top{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding:20px 0 14px}
@@ -304,7 +305,7 @@ h2.t{font-size:clamp(24px,4.6vw,32px);margin:0 0 6px}
  <h2 class="t">Nói chuyện với AI</h2>
  <p class="sub" id="ai-intro">AI đóng vai đồng nghiệp, nhà cung cấp hoặc khách hàng. Bạn nói, AI trả lời bằng giọng nói và sửa câu cho bạn sau mỗi lượt.</p>
  <div class="seg" role="group" aria-label="Chế độ"><button id="seg-rp" aria-pressed="true">Nhập vai</button><button id="seg-mp" aria-pressed="false">Chuẩn bị họp</button></div>
- <div id="ai-off" class="info" hidden>Trang này chưa kết nối được với AI ở thiết bị này. Hãy mở trang trên claude.ai khi đã đăng nhập.</div>
+ <div id="ai-off" class="info" hidden>Phần nói với AI chỉ chạy khi mở trang trên claude.ai đã đăng nhập.</div>
  <div id="rp-box"><div id="ai-setup" class="form" style="max-width:none">
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
    <label>Tình huống<select id="ai-scn"></select></label>
@@ -409,7 +410,7 @@ h2.t{font-size:clamp(24px,4.6vw,32px);margin:0 0 6px}
   </div>
   <p class="note">Phím tắt trên máy tính: phím cách để bật micro, Enter chọn mức điểm gợi ý, phím 1 đến 4 để chấm điểm.</p>
   <button class="ghost" id="c-guide" style="justify-self:start">Xem lại hướng dẫn</button>
-  <p class="ver">Phản xạ nói, phiên bản 1.0.2</p>
+  <p class="ver">Phản xạ nói, phiên bản 1.1</p>
  </div>
 </section>
 </main>
@@ -592,7 +593,7 @@ function startListen(a){
   if(c==='stopped')return;
   if(c==='unavailable'&&withLang){useLang=false;a.live(null);toast('Bấm micro lần nữa để thử lại.');return}
   if(c==='not_granted'||c==='unavailable'){dict=null;micState=c==='not_granted'?'denied':'unavailable';$$('.mic').forEach(b=>b.hidden=true);micNote();toast(c==='unavailable'?'Micro không dùng được ở đây. Bạn vẫn có thể gõ hoặc tự chấm.':'Micro chưa được cho phép. Bạn vẫn có thể gõ hoặc tự chấm.')}
-  else{a.live(null);toast(c==='rate_limited'?'Micro đang bận, thử lại sau vài giây nhé.':'Chưa bật được micro, bấm lại thử nhé.')}})}
+  else{a.live(null);toast(c==='rate_limited'?'Micro đang bận, thử lại sau vài giây nhé.':c==='network'?'Nhận giọng nói cần có mạng. Kiểm tra kết nối rồi bấm lại nhé.':'Chưa bật được micro, bấm lại thử nhé.')}})}
 function stopListenSilently(){if(listening&&dict){cur=null;dict.stop().catch(()=>{})}}
 function setupDict(d){
  dict=d;
@@ -601,6 +602,20 @@ function setupDict(d){
  d.onState(({state})=>{listening=state!=='idle';$$('.mic').forEach(b=>{const on=!!(listening&&cur&&b===cur.mic);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
   if(state==='idle'){clearTimeout(silT);const a=cur,s=sess;cur=null;if(a)setTimeout(()=>{if(s===sess||!cur)a.heardDone(heardNow())},150)}});
  micState='ok';$$('.mic').forEach(b=>b.hidden=false);micNote()}
+function webDict(){
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return null;
+ const L={p:[],f:[],s:[]};let rec=null;const emit=(k,v)=>L[k].forEach(f=>{try{f(v)}catch(e){}});
+ const cont=envKind()!=='android'&&envKind()!=='ios';
+ return {standalone:true,
+  onPartial(f){L.p.push(f)},onFinal(f){L.f.push(f)},onState(f){L.s.push(f)},
+  start(o){return new Promise((res,rej)=>{let r;try{r=new SR()}catch(e){rej({code:'unavailable'});return}
+   rec=r;r.lang=(o&&o.language)||'en-US';r.interimResults=true;r.continuous=cont;r.maxAlternatives=1;let failed=null;
+   r.onstart=()=>emit('s',{state:'listening'});
+   r.onresult=e=>{let part='';for(let k=e.resultIndex;k<e.results.length;k++){const x=e.results[k],t=(x[0]&&x[0].transcript)||'';if(x.isFinal)emit('f',{text:t});else part+=t}emit('p',{text:part})};
+   r.onerror=e=>{const c=e&&e.error;if(c==='not-allowed'||c==='service-not-allowed')failed='not_granted';else if(c==='audio-capture')failed='unavailable';else if(c==='network')failed='network';else if(c==='aborted')failed='stopped'};
+   r.onend=()=>{if(rec===r)rec=null;emit('s',{state:'idle'});if(failed&&failed!=='stopped')rej({code:failed});else res()};
+   try{r.start()}catch(e){rec=null;rej({code:'unavailable'})}})},
+  stop(){try{rec&&rec.stop()}catch(e){}return Promise.resolve()}}}
 function envKind(){const u=navigator.userAgent||'';
  if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))return 'ios';
  if(/Firefox\//.test(u))return 'firefox';
@@ -621,6 +636,7 @@ function micNote(){
  const LANG=k==='ios'?'Để máy nghe đúng tiếng Anh: thêm bàn phím English (Cài đặt, Cài đặt chung, Bàn phím), rồi bấm biểu tượng quả địa cầu để chuyển sang bàn phím English trước khi bấm micro.':mob?'Nếu máy nghe thành chữ tiếng Việt: vào cài đặt bàn phím (Gboard hoặc bàn phím Samsung), phần nhập bằng giọng nói, thêm ngôn ngữ English, rồi chọn English trước khi nói.':'';
  if(micState==='denied'){why='Bạn đã chặn quyền dùng micro cho trang này.';how=['Bấm biểu tượng ổ khóa cạnh thanh địa chỉ, chọn Micro, đổi thành Cho phép, rồi tải lại trang.',KB]}
  else if(micState==='unavailable'){why='Máy chưa bật được micro cho trang này.';how=['Kiểm tra micro có bật không và không có ứng dụng khác đang dùng, rồi tải lại trang.',KB]}
+ else if(!window.claude){why='Trình duyệt này không có tính năng nhận giọng nói.';how=['Mở trang bằng Chrome (điện thoại Android hoặc máy tính) hoặc Edge (máy tính).',KB,LANG]}
  else if(mob){why='Trên điện thoại, trang này chưa nghe giọng nói trực tiếp được, kể cả khi mở bằng Chrome.';how=[KB,LANG]}
  else{why='Trình duyệt này chưa cho trang nghe giọng nói trực tiếp.';how=['Thử mở link bằng Chrome hoặc Edge trên máy tính, đăng nhập claude.ai, rồi bấm nút micro và chọn Cho phép.',KB]}
  how.push('Hoặc nói to rồi bấm Nói xong, xem đáp án và tự chấm.');how=how.filter(Boolean);
@@ -630,18 +646,20 @@ function micNote(){
 /* ---------- answer box ---------- */
 class Ask{
  constructor(root,o={}){this.root=root;this.o=o;
-  root.innerHTML='<div class="ask"><div class="row"><button class="mic" data-a="mic"'+(dict?'':' hidden')+'>'+MIC+'<span>'+(o.micLabel||'Bấm và nói')+'</span></button>'+'<button data-a="kbd" class="pri" hidden>Nói qua bàn phím</button>'+(o.shadow?'':'<button data-a="said" hidden>Nói xong, xem đáp án</button>'+(o.noHint?'':'<button data-a="hint">Gợi ý</button>')+'<button data-a="type">Gõ</button><button data-a="reveal">Xem đáp án</button>')+'</div><form class="typeform" hidden><input lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ câu tiếng Anh"><button>Kiểm tra</button></form><p class="heard" aria-live="polite"></p><div class="res" hidden aria-live="polite"><p class="score"></p><p class="target"></p><p class="mainline" hidden></p><p class="said"></p><div class="chunkbox"></div><div class="row"><button data-a="play">Nghe lại</button><button data-a="slow">Nghe chậm</button><button data-a="retry">Nói lại</button></div></div></div>';
+  root.innerHTML='<div class="ask"><div class="row"><button class="mic" data-a="mic"'+(dict?'':' hidden')+'>'+MIC+'<span>'+(o.micLabel||'Bấm và nói')+'</span></button>'+'<button data-a="kbd" class="pri" hidden>Nói qua bàn phím</button>'+(o.shadow?'':'<button data-a="said" hidden>Nói xong, xem đáp án</button>'+(o.noHint?'':'<button data-a="hint">Gợi ý</button>')+'<button data-a="type">Gõ</button><button data-a="reveal">Xem đáp án</button>')+'</div><form class="typeform" hidden><input lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Gõ câu tiếng Anh"><button type="button" data-a="clr" class="clr" aria-label="Xoá chữ trong ô">Xoá</button><button>Kiểm tra</button></form><p class="heard" aria-live="polite"></p><div class="res" hidden aria-live="polite"><p class="score"></p><p class="target"></p><p class="mainline" hidden></p><p class="said"></p><div class="chunkbox"></div><div class="row"><button data-a="play">Nghe lại</button><button data-a="slow">Nghe chậm</button><button data-a="retry">Nói lại</button></div></div></div>';
   this.mic=$('.mic',root);this.form=$('form',root);
   micMode(root);this.target='';this.alt=[];
-  $('input',this.form).addEventListener('input',()=>{if(this.viaKbd&&$('input',this.form).value.trim())this.onSpeech()});
+  const inp=$('input',this.form);inp.addEventListener('input',()=>{if(this.viaKbd&&inp.value.trim())this.onSpeech()});
+  inp.addEventListener('focus',()=>{if(this.viaKbd&&this.stale){inp.value='';this.stale=false}});
   root.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)this.act(b.dataset.a)});
-  this.form.addEventListener('submit',e=>{e.preventDefault();const v=$('input',this.form).value.trim();if(v){if(!this.viaKbd)this.typed=true;this.check(v)}})}
- set(target,k,alt,kv){this.target=target;this.k=k||'';this.kv=kv||'';this.alt=alt||[];this.done=false;this.tier=0;this.revealed=false;this.self=false;this.typed=false;this.viaKbd=false;this.spoke=false;this.best=null;
+  this.form.addEventListener('submit',e=>{e.preventDefault();const v=inp.value.trim();if(v){if(!this.viaKbd)this.typed=true;else{this.stale=true;inp.blur()}this.check(v)}})}
+ set(target,k,alt,kv){this.target=target;this.k=k||'';this.kv=kv||'';this.alt=alt||[];this.done=false;this.tier=0;this.revealed=false;this.self=false;this.typed=false;this.viaKbd=false;this.stale=false;this.spoke=false;this.best=null;
   $('.heard',this.root).textContent='';$('.res',this.root).hidden=true;$('input',this.form).value='';this.form.hidden=true;
   const hb=$('[data-a=hint]',this.root);if(hb){hb.disabled=false;hb.textContent='Gợi ý'}}
  get assisted(){return this.revealed||this.typed}
  act(a){
-  if(a==='mic'||a==='retry')startListen(this);
+  if(a==='mic'||(a==='retry'&&dict))startListen(this);
+  else if(a==='retry'||a==='clr'){const i=$('input',this.form);if(a==='retry'&&(this.form.hidden||!this.viaKbd)){this.viaKbd=micOff();i.placeholder=this.viaKbd?'Bấm micro trên bàn phím rồi nói tiếng Anh':'Gõ câu tiếng Anh';this.form.hidden=false}i.value='';this.stale=false;$('.heard',this.root).textContent='';i.focus()}
   else if(a==='type'||a==='kbd'){const kb=a==='kbd';if(!this.form.hidden&&this.viaKbd===kb){this.form.hidden=true;return}this.viaKbd=kb;const i=$('input',this.form);i.placeholder=kb?'Bấm micro trên bàn phím rồi nói tiếng Anh':'Gõ câu tiếng Anh';this.form.hidden=false;i.focus()}
   else if(a==='hint'){this.tier++;const n=this.o.onHint?this.o.onHint(this.tier):3;const hb=$('[data-a=hint]',this.root);if(hb){if(this.tier>=n)hb.disabled=true;else hb.textContent='Gợi ý thêm'}}
   else if(a==='reveal'){this.revealed=true;this.finish(null)}
@@ -1002,7 +1020,7 @@ if(window.claude&&claude.use){
  claude.use('tts').then(t=>{if(t){tts=t;renderVoices()}}).catch(()=>{});
  claude.use('sample').then(s=>{sample=s||null;$('#ai-off').hidden=!!s;$('#ai-setup').hidden=!s;$('#mp-box').hidden=!s||$('#seg-mp').getAttribute('aria-pressed')!=='true';$('.seg').hidden=!s;if(s)$('#ai-model').textContent=S.meta.model==='fable'?'Dùng Fable khi có, đổi trong Cài đặt.':''}).catch(()=>{});
  sync.start().catch(()=>sync.setStatus('Tiến độ được lưu trên trình duyệt này.'));
-}else{micState='none';micNote();$('#ai-off').hidden=false;$('#ai-setup').hidden=true;$('#mp-box').hidden=true;$('.seg').hidden=true;sync.setStatus('Tiến độ được lưu trên trình duyệt này.')}
+}else{const wd=webDict();if(wd)setupDict(wd);else{micState='none';micNote()}$('#ai-off').hidden=false;$('#ai-setup').hidden=true;$('#mp-box').hidden=true;$('.seg').hidden=true;sync.setStatus('Tiến độ được lưu trên trình duyệt này.')}
 }
 </script>
 </body>

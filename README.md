@@ -26,3 +26,16 @@ Thêm câu: sửa file trong `data/`, chạy `python3 build.py`, mở `index.htm
 Phím tắt trên máy tính: phím cách bật micro, Enter chọn mức điểm gợi ý, 1 đến 4 chọn mức điểm.
 
 Micro trực tiếp của trang chưa chạy trên điện thoại (kể cả Chrome Android); trên máy tính thử bằng Chrome hoặc Edge. Khi không có micro trực tiếp: bấm "Nói qua bàn phím" rồi dùng micro của bàn phím điện thoại (hoặc đọc chính tả của máy tính), app vẫn chấm từng từ; hoặc nói to, bấm "Nói xong, xem đáp án" và tự chấm. AI chạy khi mở trang trên claude.ai. Mở `index.html` trực tiếp vẫn luyện được bằng cách gõ hoặc tự chấm.
+
+## Chạy như trang riêng (để dùng micro trên điện thoại)
+
+Trong khung claude.ai trên điện thoại, trang không nghe giọng nói trực tiếp được.
+Thư mục `web/` là cùng ứng dụng đó, chạy như một trang web riêng: dùng nhận giọng nói
+của trình duyệt (Chrome Android, Chrome hoặc Edge trên máy tính), giọng đọc của máy và
+lưu tiến độ trên trình duyệt. Phần nói với AI chỉ chạy trên claude.ai.
+
+- Tạo lại: `python3 build.py && python3 build_web.py`
+- Đưa thư mục `web/` lên bất kỳ trang HTTPS nào (ví dụ GitHub Pages), mở bằng Chrome,
+  rồi chọn "Thêm vào màn hình chính".
+- Chuyển tiến độ: ở bản claude.ai vào Cài đặt, sao chép bản sao lưu; ở trang riêng dán vào
+  ô khôi phục. Hai nơi không tự đồng bộ với nhau.
