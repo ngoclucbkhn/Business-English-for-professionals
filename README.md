@@ -25,4 +25,4 @@ Thêm câu: sửa file trong `data/`, chạy `python3 build.py`, mở `index.htm
 
 Phím tắt trên máy tính: phím cách bật micro, Enter chọn mức điểm gợi ý, 1 đến 4 chọn mức điểm.
 
-Micro (nhận giọng nói) chỉ chạy khi mở trang bằng Chrome hoặc Edge (máy tính, Android) hoặc trong ứng dụng Claude trên máy tính; không chạy trên iPhone, iPad, Safari, Firefox. Không có micro vẫn luyện được: nói to rồi bấm "Nói xong, xem đáp án" và tự chấm. AI chạy khi mở trang trên claude.ai. Mở `index.html` trực tiếp vẫn luyện được bằng cách gõ hoặc tự chấm.
+Micro trực tiếp của trang chưa chạy trên điện thoại (kể cả Chrome Android); trên máy tính thử bằng Chrome hoặc Edge. Khi không có micro trực tiếp: bấm "Nói qua bàn phím" rồi dùng micro của bàn phím điện thoại (hoặc đọc chính tả của máy tính), app vẫn chấm từng từ; hoặc nói to, bấm "Nói xong, xem đáp án" và tự chấm. AI chạy khi mở trang trên claude.ai. Mở `index.html` trực tiếp vẫn luyện được bằng cách gõ hoặc tự chấm.
